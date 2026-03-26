@@ -1,0 +1,703 @@
+season_number,industry,yearly_revenue,gross_margin,net_margin,original_ask_amount,original_offered_equity,valuation_requested,accepted_offer,total_deal_amount,total_deal_equity,number_of_sharks_in_deal,bootstrapped,has_patents,pitchers_state,startup_name,deal_valuation,valuation_haircut_pct,num_founders,female_founders,female_ratio,state,city,age_group,female_ratio_bucket,revenue_bucket
+1,Food and Beverage,95,,,50,5,1000,1,75,16,3,,,Delhi,BluePineFoods,469,53.1,3,1,0.333333333,Delhi,Delhi,Middle,0-0.5,50L-2Cr
+1,Vehicles/Electrical Vehicles,4,,,40,15,267,1,40,50,2,,,Gujarat,BoozScooters,80,70.03745318,1,,,Gujarat,Ahmedabad,Young,,0-50L
+1,Beauty/Fashion,,,,25,10,250,1,25,30,2,,,Delhi,HeartUpMySleeves,83,66.8,1,1,1,Delhi,Delhi,Young,0.5-1,
+1,Food and Beverage,700,48,,70,1,7000,1,70,2.75,1,,,Karnataka,TagzFoods,2545,63.64285714,2,,,Karnataka,Bangalore,Middle,,2-10Cr
+1,Children/Education,30,,,50,5,1000,,,,,,,Punjab,HeadAndHeart,,,4,3,0.75,Punjab,Patiala,Middle,0.5-1,0-50L
+1,Agriculture,79,,,50,5,1000,,,,,,,Maharashtra,Agritourism,,,2,1,0.5,Maharashtra,Baramati,Middle,0-0.5,50L-2Cr
+1,Food and Beverage,25,,,100,0.25,40000,0,,,,,yes,"Delhi,Punjab",qZenseLabs,,,2,2,1,"Delhi,Punjab","Delhi,Mohali",Middle,0.5-1,0-50L
+1,Beauty/Fashion,100,,,75,4,1875,1,75,6,1,,,Maharashtra,Peeschute,1250,33.33333333,1,,,Maharashtra,Jalna,Young,,50L-2Cr
+1,Food and Beverage,,,,50,2,2500,1,20,15,1,,,Karnataka,NOCD,133,94.68,2,,,Karnataka,Bangalore,Middle,,
+1,Beauty/Fashion,0,75,20,50,7.5,667,1,50,25,2,,,Delhi,CosIQ,200,70.0149925,2,1,0.5,Delhi,Delhi,Middle,0-0.5,Pre-revenue
+1,Food and Beverage,,18,,50,10,500,1,56.6,5.62,2,,,Bihar,JhaJiAchaar,1007,-101.4,2,2,1,Bihar,Darbhanga,Old,0.5-1,
+1,Beauty/Fashion,36,70,,75,4,1875,1,75,7.5,2,,,Gujarat,Bummer,1000,46.66666667,1,,,Gujarat,Ahmedabad,Young,,0-50L
+1,Vehicles/Electrical Vehicles,,,,100,1,10000,1,100,1.5,2,,,Maharashtra,RevampMoto,6667,33.33,3,,,Maharashtra,Nashik,Young,,
+1,Food and Beverage,,,,50,5,1000,,,,,,,Maharashtra,HungryHead,,,2,,,Maharashtra,Mumbai,Middle,,
+1,Beauty/Fashion,50,,,20,10,200,,,,,,,Maharashtra,ShrawaniEngineers,,,2,1,0.5,Maharashtra,Nagpur,Middle,0-0.5,0-50L
+1,Food and Beverage,,,,45,5,900,1,100,15,5,,yes,Telangana,SkippiIcePops,667,25.88888889,2,1,0.5,Telangana,Hyderabad,Middle,0-0.5,
+1,Children/Education,115,27,,50,10,500,1,50,20,1,,,Gujarat,Menstrupedia,250,50,2,1,0.5,Gujarat,Ahmedabad,Middle,0-0.5,50L-2Cr
+1,Beauty/Fashion,107,,,100,1,10000,,,,,,,Telangana,Hecoll,,,1,1,1,Telangana,Hyderabad,Middle,0.5-1,50L-2Cr
+1,Children/Education,1300,,,100,2,5000,1,100,4,2,,,Haryana,RaisingSuperstars,2500,50,2,1,0.5,Haryana,Gurgaon,Middle,0-0.5,>10Cr
+1,Children/Education,260,,,75,1,7500,0,,,,,yes,Gujarat,Torch-it,,,1,,,Gujarat,Ahmedabad,Middle,,2-10Cr
+1,Children/Education,,,,5,10,50,1,5,10,2,,,Haryana,Kavach,50,0,2,1,0.5,Haryana,Gurgaon,Young,0-0.5,
+1,Food and Beverage,,,,50,7.5,667,0,,,,,,Maharashtra,LaKheerDeli,,,3,2,0.666666667,Maharashtra,Pune,Middle,0.5-1,
+1,Food and Beverage,60,51,,50,2.5,2000,1,50,2.5,2,,,Kerala,BeyondSnack,2000,0,1,,,Kerala,Thiruvananthapuram,Middle,,50L-2Cr
+1,Medical/Health,0,,,56,7.5,747,1,56,33.33,2,,,Telangana,VivalyfInnovations,168,77.51004016,2,1,0.5,Telangana,Hyderabad,Young,0-0.5,Pre-revenue
+1,Vehicles/Electrical Vehicles,0,,,30,3,1000,1,30,6,1,,yes,Gujarat,MotionBreeze,500,50,4,,,Gujarat,Vadodara,Middle,,Pre-revenue
+1,Manufacturing,,,,50,5,1000,1,50,7,2,,,West Bengal,Altor,714,28.6,4,,,West Bengal,Kolkata,Young,,
+1,Manufacturing,300,50,,50,2.5,2000,1,50,10,2,,,Tamil Nadu,Ariro,500,75,2,1,0.5,Tamil Nadu,Chennai,Young,0-0.5,2-10Cr
+1,Food and Beverage,,3,1,100,5,2000,0,,,,,,Rajasthan,KabiraHandmad,,,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,
+1,Beauty/Fashion,,70,,25,5,500,1,25,20,3,,,Gujarat,Nuutjob,125,75,2,2,1,Gujarat,Ahmedabad,Young,0.5-1,
+1,Food and Beverage,130,30,,30,5,600,1,30,20,3,,,Maharashtra,Meatyour,150,75,3,,,Maharashtra,Pune,Middle,,50L-2Cr
+1,Children/Education,120,,,30,2,1500,1,30,3,3,,,Maharashtra,EventBeep,1000,33.33333333,3,1,0.333333333,Maharashtra,Pune,Young,0-0.5,50L-2Cr
+1,Food and Beverage,80,21,,30000,25,120000,,,,,,,Delhi,Gopal's56,,,1,,,Delhi,Delhi,Middle,,50L-2Cr
+1,Manufacturing,,,20,50,5,1000,1,50,15,1,,,Delhi,ARRCOATSurfaceTextures,333,66.7,3,,,Delhi,Delhi,Middle,,
+1,Beauty/Fashion,,115,,30,10,300,1,30,20,2,,,Maharashtra,Farda,150,50,2,1,0.5,Maharashtra,Nagpur,Young,0-0.5,
+1,Beauty/Fashion,250,80,10,75,4,1875,1,75,15,1,,,West Bengal,Auli,500,73.33333333,1,1,1,West Bengal,Kolkata,Middle,0.5-1,2-10Cr
+1,Food and Beverage,,,,40,3,1333,,,,,,,Maharashtra,SweeDesi,,,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,
+1,Technology/Software,,,,40,5,800,1,40,24,3,,,Delhi,LOKA,167,79.125,1,,,Delhi,Delhi,Young,,
+1,Children/Education,500,50,,30,0.5,6000,1,105,3,3,,,Karnataka,Annie,3500,41.66666667,4,1,0.25,Karnataka,Bangalore,Young,0-0.5,2-10Cr
+1,Green/CleanTech,,,,50,10,500,1,50,20,2,,yes,Madhya Pradesh,Carragreen,250,50,2,2,1,Madhya Pradesh,Indore,Middle,0.5-1,
+1,Manufacturing,180,,,50,2,2500,1,100,10,4,,,Maharashtra,TheYarnBazaar,1000,60,1,,,Maharashtra,Mumbai,Middle,,50L-2Cr
+1,Medical/Health,300,,,100,3,3333,1,100,6,2,,,Maharashtra,TheRenalProject,1667,49.9849985,1,,,Maharashtra,Mumbai,Middle,,2-10Cr
+1,Food and Beverage,,,,100,3,3333,0,,,,,,Gujarat,MorrikoPureFoods,,,3,1,0.333333333,Gujarat,Valsad,Middle,0-0.5,
+1,Technology/Software,0,,,45,5,900,,,,,,,Delhi,GoodGoodPiggy,,,2,2,1,Delhi,Delhi,Young,0.5-1,Pre-revenue
+1,Electronics,1000,,,30,3,1000,1,100,40,1,,,Haryana,HammerLifestyle,250,75,3,,,Haryana,Panipat,Young,,2-10Cr
+1,Technology/Software,,,,50,4,1250,1,25,25,1,,,Maharashtra,PNTRobotics,100,92,2,,,Maharashtra,Mumbai,Young,,
+1,Food and Beverage,100,95,,5.00E-05,5,0,1,5.00E-05,5,3,,,Telangana,Cocofit,0,,3,,,Telangana,Hyderabad,Middle,,50L-2Cr
+1,Manufacturing,380,,,80,4,2000,1,50,3.5,2,,,Maharashtra,BambooIndia,1429,28.55,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,2-10Cr
+1,Animal/Pets,,,,75,7,1071,,,,,,,Delhi,FlyingFur,,,3,1,0.333333333,Delhi,Delhi,Middle,0-0.5,
+1,Food and Beverage,,,,75,4,1875,1,75,15,2,,,West Bengal,BeyondWater,500,73.33333333,2,1,0.5,West Bengal,Kolkata,Young,0-0.5,
+1,Food and Beverage,,55,25,45,2,2250,1,45,12,2,,,Delhi,Let'sTry,375,83.33333333,4,3,0.75,Delhi,Delhi,Middle,0.5-1,
+1,Beauty/Fashion,,,,50,10,500,1,50,25,5,,,Punjab,FindYourKicksIndia,200,60,3,,,Punjab,Ludhiana,Young,,
+1,Children/Education,150,,,150,3,5000,1,150,15,3,,,Maharashtra,AasVidyalaya,1000,80,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,50L-2Cr
+1,Business Services,110,,,50,5,1000,,,,,,,West Bengal,Outbox,,,2,1,0.5,West Bengal,Kolkata,Young,0-0.5,50L-2Cr
+1,Technology/Software,250,,,80,10,800,1,80,20,1,,yes,Maharashtra,RoadBounce,400,50,1,,,Maharashtra,Pune,Middle,,2-10Cr
+1,Food and Beverage,92,,,90,3,3000,,,,,,,Maharashtra,Mommy'sKitchen,,,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,50L-2Cr
+1,Food and Beverage,27,,,50,4,1250,0,,,,,,Karnataka,IndiaHempandCo,,,1,1,1,Karnataka,Bangalore,Middle,0.5-1,0-50L
+1,Vehicles/Electrical Vehicles,,,,100,1,10000,1,1,1,1,,,Haryana,Otua,100,99,2,,,Haryana,Gurgaon,Middle,,
+1,Business Services,116,50,6,50,2.5,2000,,,,,,,Karnataka,Anthyesti,,,1,1,1,Karnataka,Bangalore,Middle,0.5-1,50L-2Cr
+1,Manufacturing,12,,,15,5,300,,,,,,,Karnataka,Ethik,,,2,,,Karnataka,Bangalore,Middle,,0-50L
+1,Animal/Pets,54,,,50,5,1000,1,60,10,4,,,Kerala,WeSTOCK,600,40,2,,,Kerala,Ernakulam,Middle,,50L-2Cr
+1,Food and Beverage,180,,,150,1.25,12000,0,,,,,,Delhi,KetoIndia,,,1,,,Delhi,Delhi,Young,,50L-2Cr
+1,Hardware,,,,120,8,1500,,,,,,yes,Maharashtra,Magiclock,,,3,,,Maharashtra,Mumbai,Middle,,
+1,Food and Beverage,,34,,65,2,3250,1,40,3,1,,,"Karnataka,West Bengal",TheStatePlate,1333,58.98461538,2,1,0.5,"Karnataka,West Bengal","Bangalore,Kolkata",Young,0-0.5,
+1,Technology/Software,35,,,35,5,700,,,,,,,Delhi,Bakarmax,,,2,,,Delhi,Delhi,Young,,0-50L
+1,Food and Beverage,,,,50,2,2500,1,100,10,5,,,Maharashtra,INACAN,1000,60,3,,,Maharashtra,Pune,Middle,,
+1,Food and Beverage,360,69,20,100,8,1250,1,100,15,3,,,Maharashtra,Get-A-Whey,667,46.64,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,2-10Cr
+1,Hardware,,,,47,10,470,1,25,75,1,,yes,Jammu & Kashmir,Sid07Designs,33,92.9787234,1,,,Jammu & Kashmir,Jammu,Young,,
+1,Beauty/Fashion,,,,35,5,700,1,35,24,2,,,Uttar Pradesh,TheQuirkyNaari,146,79.14285714,1,1,1,Uttar Pradesh,Mathura,Young,0.5-1,
+1,Beauty/Fashion,,62,,60,2,3000,1,60,4,3,,,Haryana,HairOriginals,1500,50,3,,,Haryana,Gurgaon,Middle,,
+1,Beauty/Fashion,,150,,75,5,1500,,,,,,,Maharashtra,Poo-de-Cologne,,,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,
+1,Food and Beverage,372,70,,80,0.5,16000,0,,,,,,Maharashtra,Moonshine,,,2,,,Maharashtra,Mumbai,Middle,,2-10Cr
+1,Food and Beverage,,25,,50,2,2500,0,,,,,,Haryana,Falhari,,,3,,,Haryana,Gurgaon,Middle,,
+1,Food and Beverage,,,34,100,5,2000,1,50,10,1,,,Jammu & Kashmir,NamhyaFoods,500,75,1,1,1,Jammu & Kashmir,Jammu,Young,0.5-1,
+1,Beauty/Fashion,2500,,25,100,1,10000,0,,,,,,Maharashtra,UrbanMonkey,,,1,,,Maharashtra,Mumbai,Young,,>10Cr
+1,Manufacturing,250,50,15,30,5,600,0,,,,,,Telangana,GuardianGears,,,2,1,0.5,Telangana,Hyderabad,Middle,0-0.5,2-10Cr
+1,Beauty/Fashion,,,,75,5,1500,,,,,,,Delhi,ModernMyth,,,2,1,0.5,Delhi,Delhi,Young,0-0.5,
+1,Beauty/Fashion,,65,55,40,8,500,1,50,35,2,,,Maharashtra,TheSassBar,143,71.4,1,1,1,Maharashtra,Mumbai,Young,0.5-1,
+1,Agriculture,0,,,30,10,300,1,10,40,1,,,Maharashtra,KGAgrotech,25,91.66666667,2,,,Maharashtra,Malegaon,Young,,Pre-revenue
+1,Food and Beverage,,,,20,10,200,,,,,,,Rajasthan,NuskhaKitchen,,,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,
+1,Animal/Pets,300,,16,50,4,1250,1,50,15,1,,,Maharashtra,PawsIndia,333,73.36,1,1,1,Maharashtra,Mumbai,Young,0.5-1,2-10Cr
+1,Medical/Health,120,,,100,2,5000,1,100,6,5,,,Uttarakhand,SunfoxTechnologies,1667,66.66,4,,,Uttarakhand,Dehradun,Young,,50L-2Cr
+1,Food and Beverage,,38,,150,2,7500,0,,,,,,Gujarat,Alpino,,,4,,,Gujarat,Surat,Young,,
+1,Beauty/Fashion,,,,50,8,625,1,50,50,1,,,Uttar Pradesh,IsakFragrances,100,84,1,1,1,Uttar Pradesh,Lucknow,Young,0.5-1,
+1,Manufacturing,0,,,50,10,500,,,,,,yes,Gujarat,JulaaAutomation,,,3,,,Gujarat,Ahmedabad,Middle,,Pre-revenue
+1,Manufacturing,,,10,65,1,6500,1,65,3,1,,,West Bengal,RarePlanet,2167,66.66153846,2,,,West Bengal,Kolkata,Middle,,
+1,Food and Beverage,180,,,50,10,500,,,,,,,Gujarat,ThekaCoffee,,,1,,,Gujarat,Gandhinagar,Young,,50L-2Cr
+1,Medical/Health,,,,0.00101,2,0,1,0.00101,4,4,,,Maharashtra,WattTechnovations,0,,1,,,Maharashtra,Pune,Young,,
+1,Technology/Software,63,,40,60,5,1200,0,,,,,,Uttar Pradesh,AlisteTechnologies,,,6,,,Uttar Pradesh,Noida,Young,,50L-2Cr
+1,Business Services,104,,,100,1,10000,1,100,4,1,,,Uttar Pradesh,InsuranceSamadhan,2500,75,3,1,0.333333333,Uttar Pradesh,Noida,Middle,0-0.5,50L-2Cr
+1,Food and Beverage,208,44,,75,4,1875,1,100,15,3,,,Maharashtra,HumpyA2,667,64.42666667,3,1,0.333333333,Maharashtra,Pune,Middle,0-0.5,2-10Cr
+1,Food and Beverage,200,,30,90,5,1800,,,,,,,Karnataka,KunafaWorld,,,2,1,0.5,Karnataka,Mangalore,Young,0-0.5,50L-2Cr
+1,Manufacturing,60,25,,50,5,1000,1,50,30,3,,,Maharashtra,GoldSafeSolutions,167,83.3,2,,,Maharashtra,Mumbai,Middle,,50L-2Cr
+1,Food and Beverage,72,,,75,5,1500,1,75,21,3,,,Goa,WakaoFoods,357,76.2,1,,,Goa,Goa,Middle,,50L-2Cr
+1,Manufacturing,242,30,,75,3,2500,0,,,,,,Gujarat,PDDFalcon,,,2,1,0.5,Gujarat,Gandhinagar,Young,0-0.5,2-10Cr
+1,Business Services,1020,,,100,3.5,2857,0,,,,,,Maharashtra,PlayBoxTV,,,2,,,Maharashtra,Mumbai,Young,,>10Cr
+1,Manufacturing,,,,75,15,500,,,,,,,Maharashtra,Sippline,,,1,,,Maharashtra,Pune,Middle,,
+1,Fitness/Sports/Outdoors,250,80,30,80,1,8000,1,80,6,2,,,Karnataka,KabaddiAdda,1333,83.3375,2,,,Karnataka,Bangalore,Middle,,2-10Cr
+1,Business Services,900,30,,300,1,30000,,,,,,,Karnataka,ShadesofSpring,,,2,1,0.5,Karnataka,Bangalore,Young,0-0.5,2-10Cr
+1,Children/Education,0,,,50,7.5,667,,,,,,,Karnataka,Scholify,,,1,,,Karnataka,Bangalore,Middle,,Pre-revenue
+1,Manufacturing,27,,,50,10,500,,,,,,,Uttar Pradesh,Scrapshala,,,2,2,1,Uttar Pradesh,Varanasi,Middle,0.5-1,0-50L
+1,Manufacturing,0,,,60,2.5,2400,,,,,,,Bihar,Sabjikothi,,,2,1,0.5,Bihar,Bhagalpur,Young,0-0.5,Pre-revenue
+1,Medical/Health,,,,75,2,3750,1,75,2.68,1,,,Karnataka,AyuRythm,2799,25.36,3,,,Karnataka,Bangalore,Middle,,
+1,Manufacturing,75,,,75,3,2500,,,,,,,Tamil Nadu,Astrix,,,2,1,0.5,Tamil Nadu,Coimbatore,Middle,0-0.5,50L-2Cr
+1,Business Services,16,75,30,80,7,1143,,,,,,,Maharashtra,TheaAndSid,,,2,2,1,Maharashtra,Mumbai,Middle,0.5-1,0-50L
+1,Technology/Software,100,,,200,4,5000,0,,,,,,Maharashtra,ExperentialEtc,,,2,,,Maharashtra,Mumbai,Middle,,50L-2Cr
+1,Technology/Software,170,,,50,1,5000,1,50,2,1,,,Maharashtra,GrowFitter,2500,50,2,,,Maharashtra,Mumbai,Middle,,50L-2Cr
+1,Medical/Health,,,,35,6,583,0,,,,,,Gujarat,C3Med-Tech,,,2,1,0.5,Gujarat,Ahmedabad,Middle,0-0.5,
+1,Beauty/Fashion,,,,40,10,400,1,40,25,1,,,Maharashtra,ColourMeMad-CMM,160,60,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+1,Food and Beverage,,,,40,5,800,,,,,,,Maharashtra,Mavi's,,,2,1,0.5,Maharashtra,Thane,Middle,0-0.5,
+1,Fitness/Sports/Outdoors,,,,40,2,2000,1,60,10,3,,,Delhi,TweekLabs,600,70,4,,,Delhi,Delhi,Middle,,
+1,Technology/Software,,,,35,1,3500,1,100,10,2,,yes,Delhi,Proxgy,1000,71.42857143,2,,,Delhi,Delhi,Middle,,
+1,Food and Beverage,,70,,40,10,400,1,40,20,4,,,"Delhi,Maharashtra",NomadFoodProject,200,50,2,,,"Delhi,Maharashtra","Delhi,Pune",Young,,
+1,Beauty/Fashion,,,,30,7.5,400,,,,,,,Maharashtra,TweeInOne,,,1,1,1,Maharashtra,Mumbai,Young,0.5-1,
+1,Food and Beverage,,40,,60,2,3000,0,,,,,,Maharashtra,GreenProtein,,,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+1,Food and Beverage,0,,,100,1,10000,,,,,,,Gujarat,On2Cook,,,1,,,Gujarat,Ahmedabad,Middle,,Pre-revenue
+1,Food and Beverage,,,,40,8,500,1,40,30,4,,,Uttar Pradesh,JainShikanji,133,73.4,1,,,Uttar Pradesh,Modinagar,Middle,,
+1,Technology/Software,108,,,50,4,1250,0,,,,,,Maharashtra,Woloo,,,3,2,0.666666667,Maharashtra,Mumbai,Middle,0.5-1,50L-2Cr
+1,Medical/Health,60,30,,100,2.5,4000,,,,,,,Maharashtra,ElcareIndia,,,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,50L-2Cr
+1,Beauty/Fashion,,,,20,5,400,1,21,12,3,,,Delhi,SneaKare,175,56.25,1,,,Delhi,Delhi,Young,,
+1,Beauty/Fashion,7200,70,,150,0.33,45455,0,,,,,,Gujarat,FrenchCrown,,,2,,,Gujarat,Surat,Middle,,>10Cr
+1,Business Services,100,,,100,1.75,5714,1,50,4,2,,,Uttar Pradesh,StoreMyGoods,1250,78.1239062,3,1,0.333333333,Uttar Pradesh,Noida,Middle,0-0.5,50L-2Cr
+1,Technology/Software,500,,,100,1,10000,0,,,,,,Delhi,Devnagri,,,2,,,Delhi,Delhi,Middle,,2-10Cr
+1,Manufacturing,,,,60,3,2000,1,60,10,2,,,Maharashtra,WitBlox,600,70,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+1,Food and Beverage,,,,100,10,1000,,,,,,,Maharashtra,Kineer,,,2,,,Maharashtra,Pune,Middle,,
+1,Manufacturing,,50,,40,5,800,,,,,,,Uttar Pradesh,PiChem,,,1,,,Uttar Pradesh,Lucknow,Young,,
+1,Beauty/Fashion,,,,100,1,10000,,,,,,,Delhi,Clensta,,,1,,,Delhi,Delhi,Middle,,
+1,Animal/Pets,,,,25,10,250,,,,,,,Karnataka,InfinitiInsects,,,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,
+1,Business Services,,,,50,10,500,,,,,,,Rajasthan,AshwaPro,,,1,,,Rajasthan,Jaipur,Middle,,
+1,Beauty/Fashion,260,,,75,4,1875,,,,,,,Haryana,Mine4Nine,,,2,1,0.5,Haryana,Gurgaon,Middle,0-0.5,2-10Cr
+1,Beauty/Fashion,112,,,75,7.5,1000,,,,,,,Maharashtra,StudioBeej,,,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,50L-2Cr
+1,Food and Beverage,25,,,25,5,500,,,,,,,Bihar,Sattuz,,,2,1,0.5,Bihar,Madhubani,Middle,0-0.5,0-50L
+1,Medical/Health,0,,,75,1,7500,0,,,,,,Madhya Pradesh,Scintiglo,,,1,,,Madhya Pradesh,Indore,Middle,,Pre-revenue
+1,Business Services,,,,40,4,1000,,,,,,,Uttar Pradesh,Glii,,,4,,,Uttar Pradesh,Noida,Middle,,
+1,Electronics,,,,60,3,2000,,,,,,,Delhi,StanleeIndia,,,3,,,Delhi,Delhi,Middle,,
+1,Manufacturing,,,,100,2,5000,,,,,,,Tamil Nadu,SpaceKidzIndia,,,2,1,0.5,Tamil Nadu,Chennai,Middle,0-0.5,
+1,Business Services,,,,50,4,1250,0,,,,,,Gujarat,UrbanNaps,,,2,,,Gujarat,Ahmedabad,Young,,
+1,Entertainment,,40,,75,5,1500,,,,,,,Maharashtra,Gizmoswala,,,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,
+1,Vehicles/Electrical Vehicles,,,,220,1,22000,,,,,,,Haryana,ZyppElectric,,,2,1,0.5,Haryana,Gurgaon,Young,0-0.5,
+1,Technology/Software,,,,55,1,5500,0,,,,,,Maharashtra,Picsniff,,,1,,,Maharashtra,Mumbai,Young,,
+1,Electronics,,,,50,3.5,1429,,,,,,,Delhi,Deciwood,,,2,,,Delhi,Delhi,Young,,
+1,Food and Beverage,,,,60,2,3000,,,,,,,Telangana,HappyBar,,,3,1,0.333333333,Telangana,Hyderabad,Middle,0-0.5,
+1,Business Services,,,,50,10,500,,,,,,,Gujarat,Tathastulive,,,3,1,0.333333333,Gujarat,Ahmedabad,Middle,0-0.5,
+1,Beauty/Fashion,,60,,40,10,400,,,,,,,Tamil Nadu,BandsandCups,,,1,1,1,Tamil Nadu,Chennai,Middle,0.5-1,
+1,Business Services,,,,50,2.5,2000,,,,,,,Maharashtra,MyWealthProtector,,,2,,,Maharashtra,Mumbai,Middle,,
+1,Manufacturing,,,,10,15,67,,,,,,,Karnataka,TheIris,,,2,1,0.5,Karnataka,Bangalore,Young,0-0.5,
+1,Food and Beverage,200,,,100,2.5,4000,,,,,,yes,Maharashtra,Canebot,,,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,50L-2Cr
+1,Food and Beverage,,,,35,10,350,,,,,,,Delhi,OyeDelhiOye,,,2,,,Delhi,Delhi,Middle,,
+1,Medical/Health,,,,50,5,1000,,,,,,,Maharashtra,InaliAssistiveTech,,,2,,,Maharashtra,Pune,Young,,
+1,Business Services,,,,50,25,200,,,,,,,Punjab,Meera'sCelebrations,,,2,1,0.5,Punjab,Ludhiana,Middle,0-0.5,
+1,Lifestyle/Home,,,,170,2.5,6800,0,,,,,,Haryana,Artment,,,2,1,0.5,Haryana,Gurgaon,Young,0-0.5,
+1,Manufacturing,,,,150,2.5,6000,,,,,,,Gujarat,Powertree,,,2,,,Gujarat,Gandhinagar,Middle,,
+1,Beauty/Fashion,1200,,,150,2,7500,0,,,,,,Maharashtra,Eume,,,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,>10Cr
+2,Business Services,,,,80,1,8000,1,100,2,2,,,Karnataka,Hoovu,5000,37.5,2,2,1,Karnataka,Bangalore,Young,0.5-1,
+2,Food and Beverage,,,,30,5,600,1,30,15,3,,,West Bengal,Dorji,200,66.66666667,2,,,West Bengal,Darjeeling,Young,,
+2,Beauty/Fashion,,,,100,1,10000,,,,,,,Punjab,Recode,,,2,,,Punjab,Ludhiana,Middle,,
+2,Beauty/Fashion,150,35,,50,3,1667,1,50,10,2,,,Maharashtra,VeryMuchIndian,500,70.0059988,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,50L-2Cr
+2,Electronics,,,,200,5,4000,1,100,10,2,,,Maharashtra,WatchoutWearables,1000,75,2,,,Maharashtra,Thane,Young,,
+2,Food and Beverage,,45,,75,6,1250,1,50,18,1,,,Delhi,SoupX,277.7777778,77.77777778,2,,,Delhi,Delhi,Young,,
+2,Food and Beverage,,,,75,3,2500,0,,,,,,Delhi,ATMOSPHERE,,,2,2,1,Delhi,Delhi,Young,0.5-1,
+2,Entertainment,,,,300,1,30000,1,150,0.6,3,,,"Haryana,Madhya Pradesh",Stage,25000,16.66666667,3,,,"Haryana,Madhya Pradesh","Bhiwani,Barnagar",Young,,
+2,Beauty/Fashion,,,,20,10,200,1,20,20,1,,,Maharashtra,Girgit,100,50,2,1,0.5,Maharashtra,Mumbai,Young,0-0.5,
+2,Vehicles/Electrical Vehicles,,,,75,2,3750,1,100,6.67,2,,,Telangana,GearHeadMotors,1499.250375,60.01999,2,,,Telangana,Hyderabad,Young,,
+2,Food and Beverage,,,,40,2.5,1600,1,40,4,2,,,Maharashtra,PatilKaki,1000,37.5,3,1,0.333333333,Maharashtra,Mumbai,Young,0-0.5,
+2,Manufacturing,,60,,70,5,1400,1,35,5,1,,,Maharashtra,Brandsdaddy,700,50,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+2,Beauty/Fashion,,,,100,4,2500,1,100,10,2,,,Haryana,Winston,1000,60,2,1,0.5,Haryana,Faridabad,Middle,0-0.5,
+2,Beauty/Fashion,,,,75,3,2500,0,,,,,,Karnataka,Flatheads,,,1,,,Karnataka,Bangalore,Middle,,
+2,Beauty/Fashion,,,,100,1,10000,,,,,,,Delhi,OrganicSmokes,,,3,,,Delhi,Delhi,Middle,,
+2,Food and Beverage,,,,50,3,1666.666667,1,50,8,4,,,Maharashtra,TeaFit,625,62.50000001,3,1,0.333333333,Maharashtra,Mumbai,Young,0-0.5,
+2,Business Services,,,,100,0.5,20000,1,100,2,3,,,Himachal Pradesh,Haqdarshak,5000,75,2,1,0.5,Himachal Pradesh,Shimla,Middle,0-0.5,
+2,Food and Beverage,,,,75,1,7500,,,,,,,Maharashtra,Bhaskar'sPuranpoliGhar,,,3,,,Maharashtra,Thane,Middle,,
+2,Technology/Software,2400,,,250,1,25000,,,,,,,West Bengal,GunjanAppsStudios,,,2,1,0.5,West Bengal,Kolkata,Middle,0-0.5,>10Cr
+2,Food and Beverage,,,,30,10,300,1,30,10,2,,,Gujarat,TheSimplySalad,300,0,2,1,0.5,Gujarat,Ahmedabad,Young,0-0.5,
+2,Medical/Health,,,,100,1.5,6666.666667,1,50,3.5,1,,,Maharashtra,AyuSynk,1428.571429,78.57142857,3,,,Maharashtra,Mumbai,Middle,,
+2,Technology/Software,,,,30,1,3000,1,30,3,2,,,Jharkhand,AtypicalAdvantage,1000,66.66666667,1,,,Jharkhand,Jamshedpur,Middle,,
+2,Beauty/Fashion,,,,75,1,7500,1,75,3.75,2,,,Delhi,HouseOfChikankari,2000,73.33333333,2,2,1,Delhi,Delhi,Middle,0.5-1,
+2,Beauty/Fashion,,,,25,5,500,,,,,,,Delhi,MagicOfMemories,,,1,1,1,Delhi,Delhi,Middle,0.5-1,
+2,Beauty/Fashion,350,,,65,1,6500,1,65,2,2,,,Gujarat,Paradyes,3250,50,2,1,0.5,Gujarat,Ahmedabad,Young,0-0.5,2-10Cr
+2,Lifestyle/Home,,,,50,1,5000,1,50,2,1,,,Delhi,Nestroots,2500,50,1,1,1,Delhi,Delhi,Middle,0.5-1,
+2,Beauty/Fashion,100,,,50,3.3,1515.151515,1,100,10,1,,,Rajasthan,Zillionaire,1000,33.99999999,2,,,Rajasthan,Jaipur,Young,,50L-2Cr
+2,Technology/Software,,,,50,5,1000,,,,,,,Punjab,Credmate,,,2,,,Punjab,Ludhiana,Middle,,
+2,Fitness/Sports/Outdoors,,,,75,7.5,1000,1,25,7.5,1,,,Karnataka,Freebowler,333.3333333,66.66666667,2,,,Karnataka,Bangalore,Middle,,
+2,Fitness/Sports/Outdoors,,,,40,2,2000,1,40,10,1,,,Maharashtra,ABCSports&Fitness,400,80,2,,,Maharashtra,Pune,Middle,,
+2,Technology/Software,,,,75,1.5,5000,1,75,3,2,,,Delhi,Primebook,2500,50,4,,,Delhi,Delhi,Middle,,
+2,Manufacturing,,,,80,4,2000,1,30,4,1,,,Karnataka,DailyDump,750,62.5,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,
+2,Beauty/Fashion,,,,60,2,3000,1,60,4,1,,,Maharashtra,GharSoaps,1500,50,2,,,Maharashtra,Pune,Middle,,
+2,Medical/Health,,,,100,2.5,4000,1,100,2.5,1,,,Rajasthan,Janitri,4000,0,1,,,Rajasthan,Alwar,Middle,,
+2,Manufacturing,,75,,50,2,2500,,,,,,,Rajasthan,JaipurWatchCompany,,,1,,,Rajasthan,Jaipur,Middle,,
+2,Manufacturing,,,,75,4,1875,1,75,15,4,,,Gujarat,InsideFPV,500,73.33333333,3,1,0.333333333,Gujarat,Surat,Young,0-0.5,
+2,Beauty/Fashion,,,,40,5,800,1,40,20,1,,,Delhi,Angrakhaa,200,75,2,2,1,Delhi,Delhi,Young,0.5-1,
+2,Food and Beverage,,,,150,1,15000,0,,,,,,Haryana,Diabexy,,,2,1,0.5,Haryana,Gurgaon,Middle,0-0.5,
+2,Manufacturing,,,,51,1,5100,1,51,6,2,,,Uttar Pradesh,Kyari,850,83.33333333,2,1,0.5,Uttar Pradesh,Ghaziabad,Young,0-0.5,
+2,Food and Beverage,,,,75,2.25,3333.333333,1,75,5,1,,,Delhi,MoppFoods,1500,55,2,1,0.5,Delhi,Delhi,Middle,0-0.5,
+2,Green/CleanTech,,,,50,8,625,,,,,,,Maharashtra,Econiture,,,4,,,Maharashtra,Amaravati,Middle,,
+2,Food and Beverage,,23,,72,2,3600,1,72,6.5,1,,,Maharashtra,Dobiee,1107.692308,69.23076922,2,,,Maharashtra,Shinde,Middle,,
+2,Business Services,,54,,90,3,3000,1,90,7.5,2,,,Jammu & Kashmir,FastBeetle,1200,60,2,,,Jammu & Kashmir,Srinagar,Young,,
+2,Medical/Health,,80,,60,1,6000,1,60,6,2,,,Maharashtra,Pflow,1000,83.33333333,2,1,0.5,Maharashtra,Dhule,Middle,0-0.5,
+2,Food and Beverage,,,,60,1.5,4000,1,19,1,1,,,Karnataka,VSMani,1900,52.5,3,,,Karnataka,Bangalore,Middle,,
+2,Manufacturing,,37,,50,1,5000,1,50,2,1,,,Telangana,Sepal,2500,50,2,,,Telangana,Hyderabad,Middle,,
+2,Business Services,120,,,90,2,4500,1,90,3,2,,,Tamil Nadu,Solinas,3000,33.33333333,4,1,0.25,Tamil Nadu,Chennai,Middle,0-0.5,50L-2Cr
+2,Beauty/Fashion,,69,,280,0.5,56000,0,,,,,,Gujarat,AvimeeHerbal,,,5,2,0.4,Gujarat,Surat,Middle,0-0.5,
+2,Beauty/Fashion,,45,21,75,6,1250,,,,,,,Delhi,eyenic,,,2,,,Delhi,Delhi,Middle,,
+2,Lifestyle/Home,,80,28,40,10,400,1,20,20,2,,,Rajasthan,ekatra,100,75,2,2,1,Rajasthan,Kota,Middle,0.5-1,
+2,Food and Beverage,,,,50,5,1000,1,50,25,1,,,Delhi,Raasa,200,80,1,,,Delhi,Delhi,Middle,,
+2,Manufacturing,470,,,100,1,10000,1,100,1,1,,,Tamil Nadu,NeoMotion,10000,0,3,,,Tamil Nadu,Chennai,Middle,,2-10Cr
+2,Food and Beverage,86,,,50,5,1000,1,25,5,1,,,Maharashtra,licksters,500,50,2,1,0.5,Maharashtra,Nagpur,Middle,0-0.5,50L-2Cr
+2,Beauty/Fashion,0,,,100,1,10000,,,,,,yes,West Bengal,Sayonara,,,1,,,West Bengal,Kolkata,Middle,,Pre-revenue
+2,Vehicles/Electrical Vehicles,0,,,100,1,10000,0,,,,,,Maharashtra,PMV,,,1,,,Maharashtra,Mumbai,Middle,,Pre-revenue
+2,Food and Beverage,410,,,70,2,3500,1,70,5,1,,,Maharashtra,SpiceStory,1400,60,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,2-10Cr
+2,Technology/Software,,,,75,1.5,5000,1,75,2.86,2,,,Gujarat,Bullspree,2622.377622,47.55244756,3,,,Gujarat,Ahmedabad,Middle,,
+2,Beauty/Fashion,,,,150,0.5,30000,1,150,1.5,5,,,Karnataka,Snitch,10000,66.66666667,1,,,Karnataka,Bangalore,Middle,,
+2,Business Services,,45,,150,1,15000,1,150,2.5,3,,,Telangana,Portl,6000,60,3,,,Telangana,Hyderabad,Middle,,
+2,Beauty/Fashion,,,,20,1,2000,,,,,,,Karnataka,FatToSlim,,,1,1,1,Karnataka,Bangalore,Middle,0.5-1,
+2,Food and Beverage,,,,100,2,5000,0,,,,,,Delhi,CheeseCake&Co.,,,2,1,0.5,Delhi,Delhi,Middle,0-0.5,
+2,Manufacturing,33,75,,50,10,500,1,15,10,1,,,Karnataka,Dabble,150,70,2,2,1,Karnataka,Bangalore,Middle,0.5-1,0-50L
+2,Business Services,,,,100,1.4,7142.857143,,,,,,,"Karnataka,Telangana",CloudTailor,,,3,1,0.333333333,"Karnataka,Telangana","Bangalore,Hyderabad",Middle,0-0.5,
+2,Business Services,50,,,100,10,1000,0,,,,,,Uttar Pradesh,BeUnic,,,3,1,0.333333333,Uttar Pradesh,Noida,Middle,0-0.5,0-50L
+2,Business Services,,,,80,2,4000,1,100,3,3,,,Delhi,Broomees,3333.333333,16.66666668,3,1,0.333333333,Delhi,Delhi,Middle,0-0.5,
+2,Beauty/Fashion,,,,75,2.5,3000,1,75,10,1,,,Maharashtra,Ravel,750,75,1,,,Maharashtra,Amaravati,Middle,,
+2,Food and Beverage,53,20,,75,7.5,1000,1,50,20,2,,,Gujarat,HoneyVeda,250,75,2,,,Gujarat,Ahmedabad,Middle,,50L-2Cr
+2,Manufacturing,,,,50,2,2500,1,100,4,4,,,Maharashtra,PadCare,2500,0,1,,,Maharashtra,Pune,Young,,
+2,Lifestyle/Home,120,60,,50,5,1000,1,25,5,2,,,Rajasthan,SwadeshiBlessings,500,50,3,2,0.666666667,Rajasthan,Udaipur,Middle,0.5-1,50L-2Cr
+2,Technology/Software,,,,30,2,1500,1,30,5,2,,,Maharashtra,OLL,600,60,1,,,Maharashtra,Mumbai,Young,,
+2,Medical/Health,110,,20,100,2.5,4000,,,,,,,Punjab,Febris,,,2,,,Punjab,Ferozepur,Middle,,50L-2Cr
+2,Vehicles/Electrical Vehicles,,,,75,7.5,1000,1,100,10,3,,,Gujarat,Geeani,1000,0,3,1,0.333333333,Gujarat,Ahmedabad,Middle,0-0.5,
+2,Food and Beverage,,,,75,4,1875,1,75,7.5,1,,,"Telangana,Maharashtra",Amore,1000,46.66666667,2,,,"Telangana,Maharashtra","Hyderabad,Mumbai",Middle,,
+2,Beauty/Fashion,110,80,,50,2.5,2000,,,,,,,Karnataka,LeafyAffair,,,1,,,Karnataka,Bangalore,Middle,,50L-2Cr
+2,Green/CleanTech,600,25,,60,3,2000,1,60,5,1,,,Delhi,ScrapUncle,1200,40,1,,,Delhi,Delhi,Young,,2-10Cr
+2,Food and Beverage,,63,38,40,10,400,1,40,20,1,,,Maharashtra,SharmaJiKiAata,200,50,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,
+2,Beauty/Fashion,100,60,,75,2.5,3000,1,75,10,1,,,"Kerala,Maharashtra",Manetain,750,75,2,2,1,"Kerala,Maharashtra","Kochi,Mumbai",Young,0.5-1,50L-2Cr
+2,Beauty/Fashion,114,60,,50,5,1000,0,,,,,,West Bengal,GavinParis,,,2,,,West Bengal,Kolkata,Young,,50L-2Cr
+2,Technology/Software,1600,90,,100,1,10000,1,200,4,4,,,Delhi,UnStop,5000,50,1,,,Delhi,Delhi,Middle,,>10Cr
+2,Food and Beverage,1000,,19,75,1,7500,1,50,3,1,,,"Haryana,West Bengal",BlueTea,1666.666667,77.77777777,2,,,"Haryana,West Bengal","Faridabad,Kolkata",Middle,,2-10Cr
+2,Food and Beverage,,,,100,2,5000,1,100,8,1,,,Maharashtra,TheGreenSnack,1250,75,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+2,Lifestyle/Home,117,,,50,3,1666.666667,0,,,,,,Gujarat,HobbyIndia,,,3,2,0.666666667,Gujarat,Surat,Young,0.5-1,50L-2Cr
+2,Lifestyle/Home,16,40,25,50,7.5,666.6666667,,,,,,,Rajasthan,Flhexible,,,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,0-50L
+2,Fitness/Sports/Outdoors,300,,30,75,3,2500,,,,,,,Maharashtra,UpThrust,,,2,,,Maharashtra,Mumbai,Young,,2-10Cr
+2,Food and Beverage,,,,100,0.5,20000,1,100,1.25,1,,,Chhattisgarh,Zoff,8000,60,2,,,Chhattisgarh,Raipur,Middle,,
+2,Manufacturing,115,50,18,50,3,1666.666667,0,,,,,,Maharashtra,DesiToys,,,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,50L-2Cr
+2,Technology/Software,,,,40,2,2000,1,40,3.2,2,,,Karnataka,CloudWorx,1250,37.5,1,,,Karnataka,Bangalore,Middle,,
+2,Manufacturing,,,,30,10,300,1,30,20,5,,,Gujarat,Mahantam,150,50,2,,,Gujarat,Banaskantha,Young,,
+2,Medical/Health,,,,53,1,5300,1,106,2,4,,,Delhi,MindPeers,5300,0,2,1,0.5,Delhi,Delhi,Middle,0-0.5,
+2,Food and Beverage,,40,,50,2,2500,,,,,,,Haryana,Barosi,,,1,,,Haryana,Pataudi,Middle,,
+2,Food and Beverage,,,,90,0.5,18000,1,90,1,1,,,Delhi,Daryaganj,9000,50,3,,,Delhi,Delhi,Middle,,
+2,Vehicles/Electrical Vehicles,,,,0,0.5,0,1,0,0.5,3,,,Delhi,DhruvVidyut,0,,1,,,Delhi,Delhi,Middle,,
+2,Lifestyle/Home,,52,,90,1.5,6000,,,,,,,Maharashtra,CELLBELL,,,3,,,Maharashtra,Ulhasnagar,Middle,,
+2,Manufacturing,21,35,26,50,10,500,0,,,,,yes,Maharashtra,Tipayi,,,1,,,Maharashtra,Pune,Young,,0-50L
+2,Medical/Health,,,,40,4,1000,1,40,10,1,,,Madhya Pradesh,DigiQure,400,60,2,,,Madhya Pradesh,Bhopal,Middle,,
+2,Manufacturing,,,,60,1.5,4000,,,,,,,Delhi,Nirmalaya,,,3,1,0.333333333,Delhi,Delhi,Middle,0-0.5,
+2,Beauty/Fashion,,50,35,50,5,1000,1,10,5,1,,,Gujarat,Pabiben,200,80,2,1,0.5,Gujarat,Ahmedabad,Middle,0-0.5,
+2,Lifestyle/Home,,55,,70,1,7000,1,50,7,1,,,Madhya Pradesh,Homestrap,714.2857143,89.79591837,2,1,0.5,Madhya Pradesh,Indore,Middle,0-0.5,
+2,Manufacturing,,,,150,7.5,2000,1,50,5,1,,,Haryana,uBreathe,1000,50,2,,,Haryana,Gurgaon,Middle,,
+2,Technology/Software,,25,5,100,1,10000,,,,,,,Haryana,Deyor,,,2,,,Haryana,Gurgaon,Middle,,
+2,Medical/Health,,,,70,1,7000,1,10,1,1,,,Karnataka,iMumz,1000,85.71428571,3,1,0.333333333,Karnataka,Bangalore,Middle,0-0.5,
+2,Food and Beverage,,,,50,5,1000,1,50,5,2,,,Maharashtra,TheHealthyBinge,1000,0,2,,,Maharashtra,Pune,Middle,,
+2,Beauty/Fashion,,63,,70,1,7000,1,50,2.5,1,,,Maharashtra,Freakins,2000,71.42857143,2,,,Maharashtra,Mumbai,Middle,,
+2,Lifestyle/Home,,57,,80,1,8000,1,80,2.5,3,,,"Haryana,Maharashtra",Perfora,3200,60,2,,,"Haryana,Maharashtra","Ballarpur,Karnal",Young,,
+2,Beauty/Fashion,180,83,20,75,6,1250,0,,,,,,Haryana,MidNightAngelsByPC,,,2,2,1,Haryana,Gurgaon,Middle,0.5-1,50L-2Cr
+2,Medical/Health,0,,,40,5,800,1,50,10,1,,,Haryana,CureSee,500,37.5,3,,,Haryana,Gurgaon,Middle,,Pre-revenue
+2,Medical/Health,240,,24,200,1,20000,1,200,2,3,,,Delhi,MeduLance,10000,50,2,,,Delhi,Delhi,Middle,,2-10Cr
+2,Food and Beverage,,60,40,25,5,500,1,25,20,1,,,West Bengal,Cakelicious,125,75,2,2,1,West Bengal,Kolkata,Middle,0.5-1,
+2,Fitness/Sports/Outdoors,,,,80,1,8000,,,,,,,Maharashtra,Bowled.io,,,2,,,Maharashtra,Mumbai,Middle,,
+2,Manufacturing,4500,,15,125,0.5,25000,,,,,,,Punjab,Toyshine,,,1,,,Punjab,Jalandhar,Middle,,>10Cr
+2,Medical/Health,,,,100,2,5000,1,100,5.4,2,,,Uttar Pradesh,neuphony,1851.851852,62.96296296,2,1,0.5,Uttar Pradesh,Noida,Young,0-0.5,
+2,Food and Beverage,110,,,50,2,2500,,,,,,,Madhya Pradesh,Amrutam,,,3,1,0.333333333,Madhya Pradesh,Gwalior,Middle,0-0.5,50L-2Cr
+2,Technology/Software,0,,,45,10,450,1,45,25,1,,,Punjab,HoloKitab,180,60,2,,,Punjab,Jalandhar,Middle,,Pre-revenue
+2,Food and Beverage,120,,,75,5,1500,,,,,,,Haryana,Zoe,,,2,1,0.5,Haryana,Gurgaon,Middle,0-0.5,50L-2Cr
+2,Vehicles/Electrical Vehicles,,,,50,1,5000,1,50,2.5,1,,yes,Telangana,Hornback,2000,60,2,,,Telangana,Hyderabad,Middle,,
+2,Food and Beverage,270,56,13,50,1,5000,1,50,3,2,,,Maharashtra,Malaki,1666.666667,66.66666666,2,,,Maharashtra,Mumbai,Middle,,2-10Cr
+2,Manufacturing,110,,,80,2,4000,,,,,,yes,Rajasthan,nanoclean,,,1,,,Rajasthan,Bikaner,Middle,,50L-2Cr
+2,Liquor/Alcohol,1200,,,100,1,10000,,,,,,,Goa,DesmondJi,,,2,,,Goa,Goa,Middle,,>10Cr
+2,Food and Beverage,,,,90,1.5,6000,,,,,,,Maharashtra,Cremeitalia,,,1,,,Maharashtra,Mumbai,Middle,,
+2,Business Services,,,,67,2,3350,1,67,3,2,,,Uttar Pradesh,nawgati,2233.333333,33.33333334,3,,,Uttar Pradesh,Noida,Young,,
+2,Vehicles/Electrical Vehicles,,,,50,3,1666.666667,,,,,,,Karnataka,Swytchd,,,1,,,Karnataka,Bangalore,Middle,,
+2,Food and Beverage,,,,50,2,2500,1,50,3.5,3,,,Rajasthan,GladFul,1428.571429,42.85714284,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,
+2,Medical/Health,,,,100,1.5,6666.666667,1,200,5,5,,,Karnataka,Pharmallama,4000,40,3,,,Karnataka,Bangalore,Middle,,
+2,Food and Beverage,256,70,3,65,3,2166.666667,,,,,,,West Bengal,CraveRajaFoods,,,2,,,West Bengal,Kolkata,Middle,,2-10Cr
+2,Lifestyle/Home,,56,35,100,10,1000,,,,,,,Maharashtra,VAPerfume,,,1,,,Maharashtra,Mumbai,Middle,,
+2,Technology/Software,0,,,120,0.2,60000,1,60,0.54,2,,,Haryana,Hood,11111.11111,81.48148148,3,,,Haryana,Gurgaon,Middle,,Pre-revenue
+2,Food and Beverage,,,40,100,2.5,4000,0,,,,,,Delhi,TwistingScoops,,,2,,,Delhi,Delhi,Young,,
+2,Agriculture,,22,,100,1,10000,1,50,1,2,,,Gujarat,GROWiT,5000,50,2,,,Gujarat,Surat,Middle,,
+2,Food and Beverage,,40,,200,2,10000,,,,,,,Gujarat,Makino,,,4,,,Gujarat,Himmatnagar,Young,,
+2,Medical/Health,,,,150,1,15000,1,150,2,4,,yes,Tamil Nadu,Trunome,7500,50,2,,,Tamil Nadu,Chennai,Middle,,
+2,Manufacturing,,30,,150,1,15000,1,80,2,1,,,Maharashtra,Wol3D,4000,73.33333333,4,2,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+2,Food and Beverage,,,,50,3,1666.666667,1,60,4.76,3,,,West Bengal,What'sUpWellness,1260.504202,24.3697479,2,1,0.5,West Bengal,Kolkata,Middle,0-0.5,
+2,Food and Beverage,,,,100,0.75,13333.33333,,,,,,,Delhi,ProostBeer,,,2,,,Delhi,Delhi,Middle,,
+2,Food and Beverage,75,45,35,80,15,533.3333333,,,,,,,Karnataka,DrCubes,,,2,,,Karnataka,Bangalore,Middle,,50L-2Cr
+2,Vehicles/Electrical Vehicles,54,,,75,1,7500,,,,,,,Karnataka,MetroRide,,,2,,,Karnataka,Bangalore,Middle,,50L-2Cr
+2,Technology/Software,120,50,8,40,1,4000,,,,,,,Karnataka,Conker,,,1,,,Karnataka,Bangalore,Middle,,50L-2Cr
+2,Food and Beverage,,,,75,5,1500,,,,,,,West Bengal,WTF,,,1,,,West Bengal,Kolkata,Middle,,
+2,Technology/Software,,,,50,1.25,4000,1,50,4.16,2,,,Maharashtra,funngro,1201.923077,69.95192308,3,2,0.666666667,Maharashtra,Mumbai,Middle,0.5-1,
+2,Food and Beverage,720,,,60,1.5,4000,1,15,1.5,1,,,Delhi,Aadvik,1000,75,2,,,Delhi,Delhi,Middle,,2-10Cr
+2,Business Services,1005,80,,50,1,5000,,,,,,,Telangana,oyehappy,,,2,,,Telangana,Hyderabad,Middle,,>10Cr
+2,Food and Beverage,,45,,50,2,2500,1,50,6.5,1,,,Karnataka,HealthyMaster,769.2307692,69.23076923,3,2,0.666666667,Karnataka,Bangalore,Middle,0.5-1,
+2,Lifestyle/Home,,,,1000,10,10000,,,,,,,Telangana,Kitsons,,,3,,,Telangana,Hyderabad,Middle,,
+2,Food and Beverage,,,,75,5,1500,1,75,15,1,,,Maharashtra,LondonBubble,500,66.66666667,2,,,Maharashtra,Mumbai,Middle,,
+2,Animal/Pets,0,60,,50,5,1000,,,,,,,Maharashtra,WaggyZone,,,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,Pre-revenue
+2,Food and Beverage,13,,,100,2,5000,1,50,10,1,,,"Karnataka,Andhra Pradesh",NutriCook,500,90,2,1,0.5,"Karnataka,Andhra Pradesh","Bangalore,Punganur",Middle,0-0.5,0-50L
+2,Medical/Health,,,,50,1,5000,1,20,1,1,,yes,"Jharkhand,Chhattisgarh",Subhag,2000,60,3,,,"Jharkhand,Chhattisgarh","Jhumri Telaiya,Raipur",Middle,,
+2,Beauty/Fashion,,,,50,5,1000,1,50,10,1,,,Maharashtra,SinghStyled,500,50,2,,,Maharashtra,Mumbai,Middle,,
+2,Fitness/Sports/Outdoors,31,,,60,2,3000,,,,,,,Maharashtra,ZSportsTech,,,2,,,Maharashtra,Mumbai,Middle,,0-50L
+2,Business Services,,,,75,2,3750,1,75,3.75,3,,,Maharashtra,ThePlatedProject,2000,46.66666667,1,,,Maharashtra,Mumbai,Middle,,
+2,Business Services,,,,50,1.5,3333.333333,,,,,,,Goa,VsnapU,,,4,,,Goa,Goa,Middle,,
+2,Food and Beverage,,56,,75,2.1,3571.428571,,,,,,,Maharashtra,TheHealthyFactory,,,2,,,Maharashtra,Mumbai,Young,,
+2,Business Services,,,,100,1.66,6024.096386,,,,,,,"Uttarakhand,Uttar Pradesh",Brevistay,,,5,,,"Uttarakhand,Uttar Pradesh","Dehradun,Nainital,Lucknow",Young,,
+2,Business Services,,,,50,3,1666.666667,1,50,5,1,,,Karnataka,SoulUp,1000,40.00000001,2,2,1,Karnataka,Bangalore,Middle,0.5-1,
+2,Lifestyle/Home,140,,,50,8,625,,,,,,,Bihar,TheBigBookBox ChapterOneBooks,,,2,1,0.5,Bihar,Gopalganj,Middle,0-0.5,50L-2Cr
+2,Beauty/Fashion,5100,,,150,0.5,30000,1,100,1,3,,,Karnataka,Rubans,10000,66.66666667,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,>10Cr
+2,Technology/Software,,,,25,15,166.6666667,,,,,,,"Gujarat,Uttar Pradesh",SameNotification,,,1,,,"Gujarat,Uttar Pradesh","Ahmedabad,Mirzapur",Middle,,
+2,Lifestyle/Home,,,,35,5,700,,,,,,,Gujarat,BottomLineSprays,,,2,1,0.5,Gujarat,Ahmedabad,Middle,0-0.5,
+2,Food and Beverage,,65,,100,1,10000,1,50,1,1,,,Karnataka,LilGoodness,5000,50,2,,,Karnataka,Bangalore,Middle,,
+2,Beauty/Fashion,,,,20,10,200,1,20,20,4,,,Maharashtra,ForeverModest,100,50,1,1,1,Maharashtra,Aurangabad,Young,0.5-1,
+2,Medical/Health,,,,100,10,1000,1,100,10,5,,yes,Tamil Nadu,Sahayatha,1000,0,1,1,1,Tamil Nadu,Coimbatore,Young,0.5-1,
+2,Food and Beverage,,,,50,1,5000,,,,,,,Maharashtra,WickedGud,,,3,,,Maharashtra,Mumbai,Middle,,
+2,Beauty/Fashion,,,,75,3,2500,1,10,1,1,,,Gujarat,maisha,1000,60,3,1,0.333333333,Gujarat,Ahmedabad,Middle,0-0.5,
+2,Beauty/Fashion,670,,30,100,2,5000,1,100,2,1,,,Maharashtra,NishHair,5000,0,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,2-10Cr
+2,Vehicles/Electrical Vehicles,,,,200,1,20000,,,,,,,Gujarat,MYBYK,,,1,,,Gujarat,Ahmedabad,Middle,,
+2,Food and Beverage,,,,90,0.5,18000,0,,,,,,Karnataka,GODESi,,,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,
+2,Beauty/Fashion,,,,150,0.5,30000,1,81,1,2,,,Maharashtra,TAC,8100,73,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+2,Liquor/Alcohol,,50,18,75,2.5,3000,1,50,5,2,,,Arunachal Pradesh,Naara-Aaba,1000,66.66666667,2,1,0.5,Arunachal Pradesh,Ziro,Middle,0-0.5,
+2,Beauty/Fashion,1400,,18,80,2,4000,1,80,10,1,,,Delhi,StyloBug,800,80,2,1,0.5,Delhi,Delhi,Middle,0-0.5,>10Cr
+2,Medical/Health,,,,100,1,10000,0,,,,,,Rajasthan,ZenOnco,,,2,1,0.5,Rajasthan,Jodhpur,Middle,0-0.5,
+3,Green/CleanTech,1400,,5,100,2,5000,1,100,3,1,,,Uttar Pradesh,HonestHome,3333.333333,33.33333334,1,,,Uttar Pradesh,Dhampur,Middle,,>10Cr
+3,Beauty/Fashion,2070,70,,100,0.5,20000,1,100,1,1,,,Gujarat,AdilQadri,10000,50,1,,,Gujarat,Bilimora,Young,,>10Cr
+3,Beauty/Fashion,450,,,60,2,3000,,,,,,,Rajasthan,ConsciousChemist,,,2,,,Rajasthan,Jaipur,Middle,,2-10Cr
+3,Food and Beverage,82,,,60,2,3000,1,60,5,1,,,Punjab,TheCinnamonKitchen,1200,60,1,1,1,Punjab,Chandigarh,Middle,0.5-1,50L-2Cr
+3,Business Services,,,,100,2,5000,,,,,,,Uttar Pradesh,WtfGyms,,,2,1,0.5,Uttar Pradesh,Noida,Middle,0-0.5,
+3,Technology/Software,870,,,150,1,15000,1,150,2,1,,,"Punjab,Uttar Pradesh",Intervue,7500,50,2,,,"Punjab,Uttar Pradesh","Ludhiana,Ghaziabad",Young,,2-10Cr
+3,Vehicles/Electrical Vehicles,,,,50,5,1000,1,20,5,2,,,Bihar,RodBez,400,60,2,,,Bihar,Saharsa,Middle,,
+3,Technology/Software,400,50,,80,2,4000,1,80,4,2,,,Maharashtra,Blix,2000,50,1,,,Maharashtra,Mumbai,Middle,,2-10Cr
+3,Technology/Software,,,,65,2,3250,,,,,,,Gujarat,Homversity,,,1,,,Gujarat,Ahmedabad,Young,,
+3,Beauty/Fashion,70,,,120,2,6000,1,120,4,1,,,Karnataka,TURMS,3000,50,1,,,Karnataka,Bangalore,Old,,50L-2Cr
+3,Beauty/Fashion,900,,,90,1,9000,1,90,1.5,2,,,Maharashtra,mintree,6000,33.33333333,1,1,1,Maharashtra,Nagpur,Middle,0.5-1,2-10Cr
+3,Manufacturing,,,,100,2.5,4000,,,,,,yes,Punjab,80Wash,,,3,,,Punjab,Chandigarh,Middle,,
+3,Food and Beverage,700,,,50,0.5,10000,1,200,2.67,4,,,Jharkhand,DilFoods,7490.636704,25.09363296,1,1,1,Jharkhand,Ranchi,Middle,0.5-1,2-10Cr
+3,Technology/Software,,,,50,1.25,4000,1,100,2.5,2,,yes,Telangana,AIKavach/Panoplia,4000,0,1,1,1,Telangana,Hyderabad,Middle,0.5-1,
+3,Liquor/Alcohol,143,70,,100,2.5,4000,0,,,,,,Maharashtra,Bartisans,,,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,50L-2Cr
+3,Manufacturing,700,57,,80,1,8000,,,,,,yes,Maharashtra,Aretto,,,1,,,Maharashtra,Pune,Middle,,2-10Cr
+3,Manufacturing,500,,23,50,2.5,2000,1,60,6,3,,,Haryana,Kalakaram,,,1,,,Haryana,Gurgaon,Middle,,2-10Cr
+3,Beauty/Fashion,450,,8,60,3,2000,,,,,,,Gujarat,NabhiSutra,,,2,1,0.5,Gujarat,Vadodara,Middle,0-0.5,2-10Cr
+3,Food and Beverage,3000,40,20,150,1,15000,0,,,,,,Gujarat,Zorko,,,2,,,Gujarat,Surat,Young,,>10Cr
+3,Fitness/Sports/Outdoors,600,,25,30,3,1000,1,30,4,2,,,Jammu & Kashmir,Tramboo,750,25,2,,,Jammu & Kashmir,Srinagar,Young,,2-10Cr
+3,Medical/Health,282,,,250,1,25000,1,250,1,1,,yes,Gujarat,WeHear,25000,0,2,,,Gujarat,Ahmedabad,Middle,,2-10Cr
+3,Food and Beverage,150,,,50,5,1000,1,50,20,2,,,Uttar Pradesh,Tiggle,250,75,1,1,1,Uttar Pradesh,Agra,Young,0.5-1,50L-2Cr
+3,Technology/Software,,,,50,0.5,10000,1,75,1.5,1,,,Maharashtra,WYLDCard,5000,50,3,,,Maharashtra,Mumbai,Middle,,
+3,Lifestyle/Home,,,,100,1,10000,0,,,,,yes,Karnataka,upliance.ai,,,2,,,Karnataka,Bangalore,Middle,,
+3,Food and Beverage,115,,15,100,2,5000,,,,,,,Haryana,PizzaGalleria,,,2,,,Haryana,Gohana,Middle,,50L-2Cr
+3,Vehicles/Electrical Vehicles,,,,200,4,5000,,,,,,,Maharashtra,AiCars,,,1,,,Maharashtra,Yavatmal,Young,,
+3,Technology/Software,,,,200,4,5000,,,,,,,Maharashtra,RooftopApp,,,1,,,Maharashtra,Mumbai,Middle,,
+3,Liquor/Alcohol,,42,,100,5,2000,1,200,15,1,,,Goa,GoenchiFeni,1333.333333,33.33333335,2,1,0.5,Goa,Goa,Middle,0-0.5,
+3,Beauty/Fashion,170,,5,100,1.25,8000,1,100,1.33,2,,,Delhi,Arata,7518.796992,6.0150376,2,,,Delhi,Delhi,Middle,,50L-2Cr
+3,Technology/Software,0,,,100,2.5,4000,1,20,1,1,,,Delhi,Vecros,2000,50,2,1,0.5,Delhi,Delhi,Young,0-0.5,Pre-revenue
+3,Food and Beverage,,,,50,5,1000,1,80,10,4,,,Karnataka,GudGum,800,20,2,,,Karnataka,Bangalore,Young,,
+3,Medical/Health,59,85,,30,1.2,2500,1,30,1.8,3,,yes,Maharashtra,EvaScalp,1666.666667,33.33333332,1,,,Maharashtra,Mumbai,Middle,,50L-2Cr
+3,Beauty/Fashion,113,36,,100,4,2500,0,,,,,,Haryana,Elitty,,,2,2,1,Haryana,Gurgaon,Middle,0.5-1,50L-2Cr
+3,Food and Beverage,400,,,75,3,2500,1,75,3,3,,,Delhi,HoneyTwigs,2500,0,3,,,Delhi,Delhi,Middle,,2-10Cr
+3,Food and Beverage,450,,,70,1,7000,1,70,1,2,,,Delhi,Koparo,7000,0,1,1,1,Delhi,Delhi,Middle,0.5-1,2-10Cr
+3,Beauty/Fashion,,,,30,5,600,,,,,,,Madhya Pradesh,2Ballz,,,3,,,Madhya Pradesh,Indore,Middle,,
+3,Beauty/Fashion,520,,,100,2,5000,1,200,6,5,,,West Bengal,JewelBox,3333.333333,33.33333334,2,1,0.5,West Bengal,Kolkata,Middle,0-0.5,2-10Cr
+3,Business Services,90,,,36,4,900,1,36,6,1,,,Delhi,DaakRoom,600,33.33333333,2,2,1,Delhi,Delhi,Middle,0.5-1,50L-2Cr
+3,Food and Beverage,25,,,50,3,1666.666667,,,,,,,Karnataka,Nuvedo,,,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,0-50L
+3,Medical/Health,,,,50,1.5,3333.333333,1,50,2.3,2,,yes,Maharashtra,WALK,2173.913043,34.7826087,1,,,Maharashtra,Mumbai,Young,,
+3,Beauty/Fashion,200,,,130,5,2600,0,,,,,,Gujarat,RajaRaniCoaching,,,2,1,0.5,Gujarat,Surat,Young,0-0.5,50L-2Cr
+3,Medical/Health,1100,70,,100,1.25,8000,1,100,2.25,1,,,Karnataka,DecodeAge,4444.444444,44.44444445,3,,,Karnataka,Bangalore,Middle,,>10Cr
+3,Beauty/Fashion,122,,11,48,6,800,1,60,7.5,2,,,Assam,ALittleExtra,800,0,1,1,1,Assam,Guwahati,Middle,0.5-1,50L-2Cr
+3,Beauty/Fashion,1150,,,85,1,8500,0,,,,,yes,Haryana,Assembly,,,2,,,Haryana,Gurugram,Middle,,>10Cr
+3,Beauty/Fashion,5700,,,300,0.75,40000,1,300,1.5,5,,,Maharashtra,NasherMiles,20000,50,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,>10Cr
+3,Food and Beverage,1000,,,150,2,7500,,,,,,,Karnataka,AltCo,,,2,,,Karnataka,Bangalore,Middle,,2-10Cr
+3,Beauty/Fashion,,,,75,1,7500,1,75,3,2,,yes,Maharashtra,Without,2500,66.66666667,1,,,Maharashtra,Pune,Middle,,
+3,Technology/Software,135,,30,60,1,6000,1,60,6,2,,yes,"Haryana,Gujarat",Kibo,1000,83.33333333,2,1,0.5,"Haryana,Gujarat","Faridabad,Ahmedabad",Middle,0-0.5,50L-2Cr
+3,Food and Beverage,,38,25,50,2,2500,1,10,10,1,,,Maharashtra,VOLD,100,96,1,,,Maharashtra,Ahmednagar,Young,,
+3,Beauty/Fashion,600,,4,80,1,8000,0,,,,,,Uttar Pradesh,Quirksmith,,,2,2,1,Uttar Pradesh,Agra,Middle,0.5-1,2-10Cr
+3,Lifestyle/Home,2050,,,180,1,18000,0,,,,,,Gujarat,UrbanSpace,,,2,1,0.5,Gujarat,Ahmedabad,Middle,0-0.5,>10Cr
+3,Fitness/Sports/Outdoors,,,,10,1,1000,1,25,1,1,,yes,Gujarat,HyperLab,2500,-150,3,,,Gujarat,Ahmedabad,Young,,
+3,Green/CleanTech,84,25,4,50,2,2500,0,,,,,yes,"Gujarat,Maharashtra",EcoBiotraps,,,3,1,0.333333333,"Gujarat,Maharashtra","Ahmedabad,Pune",Middle,0-0.5,50L-2Cr
+3,Technology/Software,,60,,80,2,4000,,,,,,yes,Maharashtra,Hoora,,,2,,,Maharashtra,Nagpur,Middle,,
+3,Beauty/Fashion,5000,,,150,0.5,30000,1,150,2,4,,,Delhi,YesMadam,7500,75,4,1,0.25,Delhi,Delhi,Middle,0-0.5,>10Cr
+3,Lifestyle/Home,280,,7,100,3,3333.333333,0,,,,,yes,"Gujarat,Maharashtra",Zerodor,,,2,,,"Gujarat,Maharashtra","Ahmedabad,Mumbai",Middle,,2-10Cr
+3,Food and Beverage,230,62,,60,2,3000,1,35,2.33,1,,,Karnataka,ToffeeCoffeeRoasters,1502.145923,49.92846923,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,2-10Cr
+3,Fitness/Sports/Outdoors,900,,,80,1,8000,1,80,4,2,,,Delhi,PushSports,2000,75,2,,,Delhi,Delhi,Middle,,2-10Cr
+3,Technology/Software,,,,100,0.75,13333.33333,1,100,1,1,,,Maharashtra,ORBO,10000,24.99999998,3,,,Maharashtra,Mumbai,Middle,,
+3,Beauty/Fashion,50,,,150,5,3000,0,,,,,,Maharashtra,CannazoIndia,,,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,0-50L
+3,Food and Beverage,20,70,45,40,10,400,1,40,16,4,,,Maharashtra,Chefling,250,37.5,1,,,Maharashtra,Mumbai,Young,,0-50L
+3,Beauty/Fashion,825,60,,500,5,10000,,,,,,,,IntenseFocus,,,1,,,,,Middle,,2-10Cr
+3,Food and Beverage,220,,,100,3,3333.333333,,,,,,,Karnataka,MilletAmma,,,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,2-10Cr
+3,Beauty/Fashion,1030,,,80,1,8000,1,80,2,2,,,Delhi,D'chica,4000,50,2,2,1,Delhi,Delhi,Middle,0.5-1,>10Cr
+3,Electronics,18700,14,,200,0.5,40000,1,200,1,3,yes,,Delhi,Refit,20000,50,2,,,Delhi,Delhi,Middle,,>10Cr
+3,Beauty/Fashion,,,,150,5,3000,,,,,yes,,Delhi,HouseOfBeautyIndia,,,1,1,1,Delhi,Delhi,Middle,0.5-1,
+3,Food and Beverage,440,62,,50,1.75,2857.142857,1,50,5,1,,yes,Karnataka,Artinci,1000,65,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,2-10Cr
+3,Business Services,,,,20,30,66.66666667,,,,,,,Telangana,TheRageRoom,,,1,,,Telangana,Hyderabad,Middle,,
+3,Beauty/Fashion,,,,80,2,4000,,,,,,,"Delhi,Maharashtra",Aastey,,,2,2,1,"Delhi,Maharashtra","Delhi,Mumbai",Middle,0.5-1,
+3,Medical/Health,,,,60,4,1500,1,60,4,2,,yes,West Bengal,Matri,1500,0,2,,,West Bengal,Kolkata,Middle,,
+3,Manufacturing,400,,,200,5,4000,,,,,,,Delhi,Rubbabu,,,3,2,0.666666667,Delhi,Delhi,Old,0.5-1,2-10Cr
+3,Beauty/Fashion,450,,,90,1,9000,,,,,,,Rajasthan,GulaboJaipur,,,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,2-10Cr
+3,Manufacturing,360,,,45,1.5,3000,1,20,1,1,,,Delhi,AristaVault,2000,33.33333333,2,1,0.5,Delhi,Delhi,Middle,0-0.5,2-10Cr
+3,Technology/Software,,,,55,1,5500,1,60,2,2,,,"Tamil Nadu,Uttar Pradesh",ToHands,3000,45.45454545,3,,,"Tamil Nadu,Uttar Pradesh","Erode,Kanpur",Young,,
+3,Technology/Software,,,,60,1,6000,1,60,1.5,1,,,Karnataka,PlusGold,4000,33.33333333,2,,,Karnataka,Bangalore,Middle,,
+3,Medical/Health,100,,,100,2.5,4000,1,100,5,4,funded,yes,Karnataka,Aroleap,2000,50,3,,,Karnataka,Bangalore,Middle,,50L-2Cr
+3,Medical/Health,750,70,,100,1,10000,1,100,1,1,yes,,,Cosmix,10000,0,2,1,0.5,,,Middle,0-0.5,2-10Cr
+3,Beauty/Fashion,1000,,,68.7,1,6870,,,,,funded,,Rajasthan,Fabriclore,,,3,,,Rajasthan,Jaipur,Middle,,2-10Cr
+3,Beauty/Fashion,,,,25,25,100,1,25,25,1,,,Maharashtra,PolishMePretty,100,0,1,1,1,Maharashtra,Pune,Young,0.5-1,
+3,Manufacturing,450,,,500,2,25000,,,,,,yes,,GridMats,,,2,,,,,Middle,,2-10Cr
+3,Food and Beverage,1400,,,60,2,3000,1,60,3,3,yes,,"West Bengal,Uttar Pradesh",UnclePetersPanCakes,2000,33.33333333,2,,,"West Bengal,Uttar Pradesh","Kolkata,Varanasi",Middle,,>10Cr
+3,Business Services,400,,,60,2,3000,,,,,,yes,Haryana,CreativeHatti,,,5,2,0.4,Haryana,Panchkula,Middle,0-0.5,2-10Cr
+3,Beauty/Fashion,210,,,60,2,3000,1,60,5,2,yes,,Karnataka,CandidMen,1200,60,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,2-10Cr
+3,Beauty/Fashion,290,,16,50,1,5000,1,50,4,1,funded,,Delhi,Flyrobe,1250,75,1,1,1,Delhi,Delhi,Middle,0.5-1,2-10Cr
+3,Medical/Health,400,,3,60,2,3000,1,120,4,4,,,Haryana,WiseLife,3000,0,2,1,0.5,Haryana,Gurugram,Middle,0-0.5,2-10Cr
+3,Medical/Health,,,,75,1.5,5000,1,75,5,1,funded,yes,Gujarat,Cervicheck,1500,70,2,1,0.5,Gujarat,Vadodara,Middle,0-0.5,
+3,Food and Beverage,107,,,100,1,10000,,,,,,,West Bengal,Eatverse,,,3,,,West Bengal,Kolkata,Middle,,50L-2Cr
+3,Beauty/Fashion,,87,,70,1,7000,1,35,0.5,2,funded,,Madhya Pradesh,AvataarSkincare,7000,0,1,1,1,Madhya Pradesh,Bhopal,Middle,0.5-1,
+3,Business Services,,,,200,10,2000,,,,,,,Maharashtra,ChalteFirteMangalkaryalay,,,3,1,0.333333333,Maharashtra,Latur,Middle,0-0.5,
+3,Agriculture,225,,,75,3,2500,1,75,15,1,,,Maharashtra,KryzenBiotech,500,80,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,2-10Cr
+3,Food and Beverage,,50,,35,4,875,1,35,6,2,funded,,Karnataka,FOMO,583.3333333,33.33333334,2,,,Karnataka,Bangalore,Young,,
+3,Technology/Software,,,,25,10,250,1,25,10,3,,,Kerala,ModelVerse,250,0,1,,,Kerala,Kozhikode,Young,,
+3,Vehicles/Electrical Vehicles,,,,30,5,600,,,,,,,Maharashtra,VikrantBikes,,,1,,,Maharashtra,Satara,Young,,
+3,Beauty/Fashion,120,,35,30,3,1000,1,30,3,1,yes,,Rajasthan,TheShellHair,1000,0,1,1,1,Rajasthan,Ajmer,Young,0.5-1,50L-2Cr
+3,Food and Beverage,0,,,45,6,750,,,,,funded,,Haryana,Rize,,,2,,,Haryana,Gurgaon,Young,,Pre-revenue
+3,Business Services,,,,7,10,70,1,7,10,2,,,Delhi,MEPACK,70,0,2,,,Delhi,Delhi,Young,,
+3,Beauty/Fashion,4700,55,,250,1,25000,,,,,yes,,Delhi,BaccaBucci,,,2,,,Delhi,Delhi,Young,,>10Cr
+3,Children/Education,,,,25,1.5,1666.666667,1,25,2,1,funded,yes,Karnataka,Vobble,1250,25.00000001,2,2,1,Karnataka,Bangalore,Middle,0.5-1,
+3,Beauty/Fashion,400,,25,60,2.5,2400,,,,,yes,,Delhi,BeUNatural,,,1,,,Delhi,Delhi,Middle,,2-10Cr
+3,Beauty/Fashion,380,63,1,75,3,2500,,,,,,,Uttar Pradesh,Erotissch,,,2,2,1,Uttar Pradesh,Agra,Middle,0.5-1,2-10Cr
+3,Food and Beverage,16,,,50,3,1666.666667,1,10,5,1,yes,,Maharashtra,Niblerzz,200,88,2,2,1,Maharashtra,Mumbai,Middle,0.5-1,0-50L
+3,Food and Beverage,706,48,,90,2.5,3600,,,,,yes,,Delhi,Sorich,,,2,1,0.5,Delhi,Delhi,Middle,0-0.5,2-10Cr
+3,Beauty/Fashion,3600,50,,75,1,7500,1,75,2.5,5,yes,,Assam,LittleBox,3000,60,2,1,0.5,Assam,Guwahati,Middle,0-0.5,>10Cr
+3,Food and Beverage,720,65,,60,1.5,4000,1,60,2.5,1,,,Uttar Pradesh,CremeCastle,2400,40,2,1,0.5,Uttar Pradesh,Noida,Middle,0-0.5,2-10Cr
+3,Food and Beverage,38,,17,50,5,1000,1,10,5,1,,,Uttarakhand,Namakwali,200,80,2,1,0.5,Uttarakhand,,Middle,0-0.5,0-50L
+3,Beauty/Fashion,80,60,50,80,5,1600,,,,,,,Maharashtra,KariboCosmetics,,,2,2,1,Maharashtra,Mumbai,Young,0.5-1,50L-2Cr
+3,Beauty/Fashion,700,60,,200,4,5000,1,75,6,3,,,Himachal Pradesh,Deeva,1250,75,1,,,Himachal Pradesh,Bangana,Middle,,2-10Cr
+3,Technology/Software,160,,,100,2.5,4000,1,100,10,1,,,Maharashtra,DesignTemplate,1000,75,1,,,Maharashtra,Bid,Middle,,50L-2Cr
+3,Business Services,640,,25,100,1,10000,1,100,1.5,3,funded,,"Delhi,Bihar,Kerala",Sama,6666.666667,33.33333333,3,1,0.333333333,"Delhi,Bihar,Kerala",Delhi,Middle,0-0.5,2-10Cr
+3,Manufacturing,150,,,500,5,10000,,,,,funded,yes,Rajasthan,GoldenFeathers,,,3,1,0.333333333,Rajasthan,Jaipur,Middle,0-0.5,50L-2Cr
+3,Technology/Software,,,,120,3,4000,,,,,yes,,Maharashtra,Myracle.io,,,1,,,Maharashtra,Mumbai,Middle,,
+3,Food and Beverage,62,40,,50,5,1000,,,,,,,Maharashtra,Cup-ji,,,2,,,Maharashtra,Mumbai,Middle,,50L-2Cr
+3,Beauty/Fashion,478,52,,80,2,4000,1,40,2,1,funded,,Tamil Nadu,AToddlerThing,2000,50,2,1,0.5,Tamil Nadu,Coimbatore,Middle,0-0.5,2-10Cr
+3,Medical/Health,,60,,100,2,5000,1,50,1.32,1,funded,,Maharashtra,FlexifyMe,3787.878788,24.24242424,2,,,Maharashtra,Pune,Middle,,
+3,Green/CleanTech,,,,0.0125,1,1.25,1,0.0125,1,5,funded,,Haryana,Dharaksha,1.25,0,2,,,Haryana,Faridabad,Middle,,
+3,Technology/Software,840,,,110,1.28,8593.75,1,60,1,2,funded,,"Delhi,Karnataka",iDreamCareer,6000,30.18181818,2,,,"Delhi,Karnataka","Delhi,Bangalore",Middle,,2-10Cr
+3,Liquor/Alcohol,,,,50,2,2500,1,20,1,1,funded,,Maharashtra,RockPaperRum,2000,20,1,,,Maharashtra,Mumbai,Middle,,
+3,Food and Beverage,460,,8,100,3,3333.333333,0,,,,yes,,Gujarat,Fit&Flex,,,1,,,Gujarat,Ahmedabad,Middle,,2-10Cr
+3,Medical/Health,47,,,100,3.33,3003.003003,,,,,funded,,Delhi,Sukham,,,4,1,0.25,Delhi,Delhi,Middle,0-0.5,0-50L
+3,Medical/Health,281,80,,100,1,10000,1,50,5,1,yes,,Maharashtra,Smotect,1000,90,1,,,Maharashtra,Mumbai,Middle,,2-10Cr
+3,Manufacturing,60,50,30,150,2.5,6000,1,75,5,1,yes,,Karnataka,Katidhan,1500,75,1,,,Karnataka,Bangalore,Middle,,50L-2Cr
+3,Technology/Software,,,,80,5,1600,1,40,8,2,funded,,Delhi,NEMAAI,500,68.75,1,1,1,Delhi,Delhi,Middle,0.5-1,
+3,Business Services,,,,150,5,3000,,,,,,,Delhi,MaplePods,,,1,,,Delhi,Delhi,Middle,,
+3,Others,626,20,8,80,2,4000,1,40,2,2,yes,,,SpecOps,2000,50,1,,,,,Middle,,2-10Cr
+3,Technology/Software,,,,70,2,3500,1,50,2.5,2,funded,,Uttar Pradesh,KaabilKids,2000,42.85714286,3,1,0.333333333,Uttar Pradesh,Noida,Middle,0-0.5,
+3,Lifestyle/Home,410,80,,75,7.5,1000,,,,,funded,,Maharashtra,OddGiraffe,,,2,,,Maharashtra,Mumbai,Middle,,2-10Cr
+3,Medical/Health,90,66,,100,2.5,4000,1,20,0.67,1,,yes,"Telangana,Karnataka",Nemocare,2985.074627,25.37313433,2,1,0.5,"Telangana,Karnataka","Hyderabad,Bangalore",Middle,0-0.5,50L-2Cr
+3,Beauty/Fashion,300,,10,75,3,2500,1,40,3,1,,,Maharashtra,WhySoBlue,1333.333333,46.66666668,2,2,1,Maharashtra,Mumbai,Middle,0.5-1,2-10Cr
+3,Technology/Software,128,,,80,1,8000,1,80,1,1,,,Odisha,CoratiaTechnologies,8000,0,2,,,Odisha,Rourkela,Middle,,50L-2Cr
+3,Manufacturing,110,,,90,1,9000,,,,,,,Uttar Pradesh,Coolant,,,1,,,Uttar Pradesh,Noida,Middle,,50L-2Cr
+3,Technology/Software,0,,,72,4,1800,1,72,4,2,funded,,Telangana,Xmachines,1800,0,1,,,Telangana,Hyderabad,Middle,,Pre-revenue
+3,Lifestyle/Home,100,80,30,200,10,2000,,,,,,,Punjab,Luvottica,,,1,,,Punjab,Abohar,Middle,,50L-2Cr
+3,Food and Beverage,60,65,,50,2,2500,1,100,10,2,funded,,"Maharashtra,Uttar Pradesh,Haryana",FarmDidi,1000,60,3,2,0.666666667,"Maharashtra,Uttar Pradesh,Haryana","Amravati,Lucknow,Bahadurgarh",Middle,0.5-1,50L-2Cr
+3,Food and Beverage,180,65,15,75,7.5,1000,1,75,15,1,,,Delhi,Popcorn,500,50,1,,,Delhi,Delhi,Middle,,50L-2Cr
+3,Business Services,0,,,100,2,5000,1,50,10,2,funded,,Karnataka,Prorata,500,90,1,,,Karnataka,Bangalore,Middle,,Pre-revenue
+3,Business Services,740,75,,50,2,2500,1,50,4,2,yes,,Rajasthan,Indigifts,1250,50,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,2-10Cr
+3,Vehicles/Electrical Vehicles,0,,,50,5,1000,,,,,,,"Arunachal Pradesh,Uttarakhand",AlienVersions,,,2,,,"Arunachal Pradesh,Uttarakhand","Itanagar,Dehradun",Young,,Pre-revenue
+3,Food and Beverage,250,60,,60,4,1500,1,30,2.5,1,funded,,Maharashtra,Rocca,1200,20,2,1,0.5,Maharashtra,Nagpur,Young,0-0.5,2-10Cr
+3,Technology/Software,25,,,100,1,10000,,,,,funded,yes,Maharashtra,KikoLive,,,3,1,0.333333333,Maharashtra,Mumbai,Middle,0-0.5,0-50L
+3,Others,0,,,80,2,4000,,,,,,yes,Karnataka,Melooha,,,3,1,0.333333333,Karnataka,Bangalore,Middle,0-0.5,Pre-revenue
+3,Technology/Software,46,,,100,2.5,4000,,,,,yes,,"Punjab,Gujarat",FUTRStudios,,,2,,,"Punjab,Gujarat","Chandigarh,Ahmedabad",Middle,,0-50L
+3,Lifestyle/Home,1000,,,100,2.5,4000,1,100,4,3,yes,,Delhi,Allter,2500,37.5,1,1,1,Delhi,Delhi,Middle,0.5-1,2-10Cr
+3,Food and Beverage,150,,,50,7,714.2857143,1,50,10,1,yes,,Jharkhand,FirstBudOrganics,500,30,2,1,0.5,Jharkhand,Deoghar,Middle,0-0.5,50L-2Cr
+3,Lifestyle/Home,330,,,60,7,857.1428571,,,,,funded,,Uttar Pradesh,Shararat,,,2,1,0.5,Uttar Pradesh,Noida,Middle,0-0.5,2-10Cr
+3,Children/Education,1025,,,200,1,20000,,,,,,,Rajasthan,Competishun,,,3,,,Rajasthan,Jaipur,Middle,,>10Cr
+3,Beauty/Fashion,190,,15,100,2.5,4000,,,,,,,Maharashtra,BombayClosetCleanse,,,2,2,1,Maharashtra,Mumbai,Young,0.5-1,50L-2Cr
+3,Food and Beverage,840,,9,90,3,3000,,,,,,,Maharashtra,KioskKaffee,,,3,,,Maharashtra,Pune,Middle,,2-10Cr
+3,Lifestyle/Home,1000,,15,75,3,2500,1,50,2,2,,,Telangana,NeonAttack,2500,0,2,,,Telangana,Hyderabad,Young,,2-10Cr
+3,Lifestyle/Home,398,,,50,1,5000,1,100,3.2,5,funded,,Punjab,PTal,3125,37.5,3,1,0.333333333,Punjab,Amritsar,Young,0-0.5,2-10Cr
+3,Technology/Software,,,,80,5,1600,,,,,,,Uttar Pradesh,RoadPilot,,,2,1,0.5,Uttar Pradesh,Lucknow,Middle,0-0.5,
+3,Lifestyle/Home,,,,15,1,1500,,,,,,yes,Karnataka,SmartMop,,,2,,,Karnataka,Mysuru,Young,,
+3,Beauty/Fashion,300,80,,100,2,5000,1,100,4,4,,,Uttar Pradesh,Lea,2500,50,2,2,1,Uttar Pradesh,Noida,Middle,0.5-1,2-10Cr
+3,Entertainment,,,,200,30,666.6666667,,,,,,,Telangana,$KrishnaRama,,,2,,,Telangana,Hyderabad,Middle,,
+3,Business Services,142,36,12,150,5,3000,,,,,,,Haryana,Rentit4me,,,3,2,0.666666667,Haryana,Gurugram,Middle,0.5-1,50L-2Cr
+3,Green/CleanTech,0,,,25,5,500,1,25,8,2,,,Maharashtra,CoolTheGlobe,312.5,37.5,1,1,1,Maharashtra,Pune,Middle,0.5-1,Pre-revenue
+3,Green/CleanTech,320,,,100,1.33,7518.796992,1,200,4,5,funded,,Gujarat,Canvaloop,5000,33.5,2,1,0.5,Gujarat,Surat,Middle,0-0.5,2-10Cr
+3,Green/CleanTech,220,30,,70,1,7000,,,,,funded,,Rajasthan,DigitalPaani,,,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,2-10Cr
+4,Beauty/Fashion,1000,,,100,1,10000,1,100,1.5,2,funded,,Maharashtra,FAEBeauty,6666.666667,33.33333333,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,2-10Cr
+4,Food and Beverage,,,,100,1,10000,1,100,2,1,,,Delhi,CONFECT,5000,50,1,1,1,Delhi,Delhi,Middle,0.5-1,
+4,Technology/Software,,,,50,1,5000,,,,,,,Goa,Indulge,,,2,1,0.5,Goa,Goa,Middle,0-0.5,
+4,Beauty/Fashion,525,,10,100,2,5000,1,100,5,2,,,Gujarat,BLFabric,2000,60,1,0,0,Gujarat,Surat,Middle,0,2-10Cr
+4,Beauty/Fashion,,,,120,0.5,24000,1,300,3,2,funded,,Haryana,CultureCircle,10000,58.33333333,2,0,0,Haryana,Gurugram,Young,0,
+4,Medical/Health,,,,75,1,7500,,,,,,,Rajasthan,NexeraHealth,,,1,0,0,Rajasthan,Jaipur,Young,0,
+4,Technology/Software,,,40,50,1,5000,1,500,51,1,funded,,"Delhi,Maharashtra",NOOE,980.3921569,80.39215686,2,1,0.5,"Delhi,Maharashtra","Delhi,Pune",Middle,0-0.5,
+4,Food and Beverage,,70,,100,1,10000,1,100,1.5,1,funded,,Maharashtra,GoZero,6666.666667,33.33333333,1,0,0,Maharashtra,Mumbai,Middle,0,
+4,Technology/Software,,,,500,5,10000,,,,,funded,,Jammu & Kashmir,CurveElectric,,,2,0,0,Jammu & Kashmir,Srinagar,Middle,0,
+4,Food and Beverage,600,,,50,2,2500,1,50,5,1,,,Maharashtra,Gudworld,1000,60,2,2,1,Maharashtra,Aurangabad,Young,0.5-1,2-10Cr
+4,Lifestyle/Home,600,,,60,1,6000,1,100,3.7,2,funded,yes,Delhi,airth,2702.702703,54.95495495,2,0,0,Delhi,Delhi,Middle,0,2-10Cr
+4,Lifestyle/Home,357,,,75,1.5,5000,,,,,funded,,Uttar Pradesh,OneDios,,,1,0,0,Uttar Pradesh,Noida,Middle,0,2-10Cr
+4,Medical/Health,,,,54,1.5,3600,1,100,4.2,3,,yes,Delhi,InnerGize,2380.952381,33.86243386,3,1,0.333333333,Delhi,Delhi,Middle,0-0.5,
+4,Beauty/Fashion,1200,,,120,1,12000,,,,,,,Haryana,PersonalTouchSkincare,,,2,1,0.5,Haryana,Panipat,Middle,0-0.5,>10Cr
+4,Lifestyle/Home,506,,,50,1,5000,1,250,10,1,funded,,Uttarakhand,KIWIKisanWindow,2500,50,2,1,0.5,Uttarakhand,Dehradun,Middle,0-0.5,2-10Cr
+4,Fitness/Sports/Outdoors,1420,47,,100,1,10000,1,75,1.15,1,yes,,Delhi,TripoleGear,6521.73913,34.7826087,1,0,0,Delhi,Delhi,Middle,0,>10Cr
+4,Technology/Software,,,,80,2.5,3200,1,80,4,1,,,Madhya Pradesh,Neosapien,2000,37.5,2,0,0,Madhya Pradesh,"Gwalior,Indore",Young,0,
+4,Food and Beverage,,50,35,30,5,600,0,,,,,,Rajasthan,MissCheesecake,,,2,1,0.5,Rajasthan,Jodhpur,Young,0-0.5,
+4,Food and Beverage,550,,2,200,3,6666.666667,1,200,6,3,yes,,Delhi,SpeedKitchen,3333.333333,50.00000001,2,0,0,Delhi,Delhi,Middle,0,2-10Cr
+4,Fitness/Sports/Outdoors,,,,50,10,500,1,50,12.5,1,,,Haryana,MudgarClub,400,20,2,0,0,Haryana,,Middle,0,
+4,Children/Education,5600,,,150,0.5,30000,0,,,,funded,yes,Maharashtra,ImagiMake,,,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,>10Cr
+4,Medical/Health,,,,100,1,10000,,,,,,,Uttar Pradesh,BeastLife,,,2,0,0,Uttar Pradesh,"Kanpur,Lucknow",Middle,0,
+4,Beauty/Fashion,275,60,,80,2,4000,,,,,,,Haryana,GoDevil,,,2,1,0.5,Haryana,Gurugram,Young,0-0.5,2-10Cr
+4,Beauty/Fashion,500,,,50,2,2500,0,,,,,,Madhya Pradesh,Havintha,,,1,0,0,Madhya Pradesh,Indore,Middle,0,2-10Cr
+4,Lifestyle/Home,2800,,,100,1,10000,1,50,1.25,1,,,Uttar Pradesh,NurturingGreen,4000,60,1,0,0,Uttar Pradesh,Lucknow,Middle,0,>10Cr
+4,Lifestyle/Home,1048,70,,80,0.8,10000,0,,,,funded,,Madhya Pradesh,kyari,,,2,0,0,Madhya Pradesh,Indore,Middle,0,>10Cr
+4,Children/Education,,,,15,10,150,1,15,10,1,,,Goa,ProjectClay,150,0,2,1,0.5,Goa,Goa,Young,0-0.5,
+4,Vehicles/Electrical Vehicles,,,,30,10,300,,,,,,,Maharashtra,DeniBikes,,,1,0,0,Maharashtra,Pune,Young,0,
+4,Lifestyle/Home,,77,62,30,10,300,,,,,,,Maharashtra,PrettyLittleShop,,,1,1,1,Maharashtra,Mumbai,Young,0.5-1,
+4,Lifestyle/Home,1200,,,70,2,3500,1,70,3,2,,,Maharashtra,Aquapeya,2333.333333,33.33333334,2,0,0,Maharashtra,Sangli,Middle,0,>10Cr
+4,Manufacturing,,,,50,1,5000,1,50,1.5,1,funded,yes,Telangana,Jarsh,3333.333333,33.33333334,3,0,0,Telangana,Hyderabad,Middle,0,
+4,Beauty/Fashion,,24,,75,2.2,3409.090909,,,,,funded,,Uttar Pradesh,DACBY,,,1,0,0,Uttar Pradesh,Kanpur,Middle,0,
+4,Beauty/Fashion,1500,,,70,1,7000,1,70,1.5,2,yes,,Rajasthan,Shyle,4666.666667,33.33333333,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,>10Cr
+4,Business Services,12400,,9,300,1,30000,1,100,0.8,1,,,Maharashtra,SavaniHeritage,12500,58.33333333,3,0,0,Maharashtra,Mumbai,Middle,0,>10Cr
+4,Beauty/Fashion,590,43,,90,3,3000,1,90,6.5,1,,,Haryana,SNEAKINN,1384.615385,53.84615383,2,1,0.5,Haryana,Gurugram,Middle,0-0.5,2-10Cr
+4,Medical/Health,250,45,,60,1,6000,1,60,4,3,yes,yes,"Punjab,Kerala",fupro,1500,75,2,0,0,"Punjab,Kerala",Chandigarh,Young,0,2-10Cr
+4,Beauty/Fashion,77,,15,60,6,1000,,,,,,,Maharashtra,Kanvas,,,1,1,1,Maharashtra,Mumbai,Young,0.5-1,50L-2Cr
+4,Manufacturing,1200,,,50,0.33,15151.51515,,,,,,,Maharashtra,ezo,,,3,0,0,Maharashtra,Akola,Middle,0,>10Cr
+4,Technology/Software,61,,,75,1,7500,1,75,1.5,3,funded,yes,Maharashtra,Seven,5000,33.33333333,3,0,0,Maharashtra,Mumbai,Middle,0,50L-2Cr
+4,Technology/Software,160,,40,50,2.5,2000,1,50,10,1,,,Delhi,TheFutureAnimations,500,75,2,0,0,Delhi,Delhi,Young,0,50L-2Cr
+4,Technology/Software,,,,50,4,1250,1,100,8,3,,,Rajasthan,Aignosis,1250,0,2,0,0,Rajasthan,Jaipur,Young,0,
+4,Manufacturing,800,,15,60,1,6000,1,60,4,2,yes,,Delhi,Rosha,1500,75,3,0,0,Delhi,Delhi,Middle,0,2-10Cr
+4,Technology/Software,,,,30,3,1000,,,,,,,Madhya Pradesh,MakeMyPayment,,,4,1,0.25,Madhya Pradesh,Ujjain,Middle,0-0.5,
+4,Medical/Health,,90,,50,1.75,2857.142857,1,50,2.27,1,,,Delhi,PatchUp,2202.643172,22.90748898,1,1,1,Delhi,Delhi,Middle,0.5-1,
+4,Beauty/Fashion,850,68,,25,0.5,5000,1,25,1,1,yes,,Tamil Nadu,tikitoro,2500,50,1,1,1,Tamil Nadu,Chennai,Middle,0.5-1,2-10Cr
+4,Medical/Health,70,49,,50,1.25,4000,1,50,4,1,funded,yes,Uttar Pradesh,Ashva,1250,68.75,1,1,1,Uttar Pradesh,Ghaziabad,Young,0.5-1,50L-2Cr
+4,Beauty/Fashion,130,,20,50,2.5,2000,1,50,10,1,,,Maharashtra,AseemShakti,500,75,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,50L-2Cr
+4,Agriculture,1437,,8,100,1,10000,1,50,1,2,,,Rajasthan,RBDMachineTools,5000,50,2,0,0,Rajasthan,Jaipur,Middle,0,>10Cr
+4,Green/CleanTech,,,,300,5,6000,,,,,,yes,Maharashtra,MidasPaint,,,4,0,0,Maharashtra,Pune,Middle,0,
+4,Fitness/Sports/Outdoors,270,,,80,4,2000,1,80,6,1,,,Maharashtra,GoodlandPickleball,1333.333333,33.33333335,2,0,0,Maharashtra,Mumbai,Middle,0,2-10Cr
+4,Food and Beverage,582,69,,50,2,2500,1,400,22.22,5,funded,,Haryana,TheNaturikCo,1800.180018,27.99279928,2,1,0.5,Haryana,Panchkula,Middle,0-0.5,2-10Cr
+4,Fitness/Sports/Outdoors,819,,,80,1.5,5333.333333,1,160,5,2,funded,yes,Karnataka,Metashot,3200,40,3,0,0,Karnataka,Bangalore,Middle,0,2-10Cr
+4,Food and Beverage,738,,,70,1,7000,1,140,6,3,yes,,Telangana,GabruDiChaap,2333.333333,66.66666667,2,0,0,Telangana,Hyderabad,Middle,0,2-10Cr
+4,Beauty/Fashion,35,,,50,6,833.3333333,1,100,20,2,yes,,Gujarat,YaanMan,500,40,1,0,0,Gujarat,Ahmedabad,Young,0,0-50L
+4,Lifestyle/Home,100,,,50,1,5000,1,50,1,1,funded,,Karnataka,SonicLamb,5000,0,2,0,0,Karnataka,Mangalore,Middle,0,50L-2Cr
+4,Food and Beverage,200,,,50,1.66,3012.048193,1,50,2.5,1,funded,,Assam,Woolah,2000,33.60000001,1,0,0,Assam,Sivasagar,Middle,0,50L-2Cr
+4,Beauty/Fashion,835,70,,70,2,3500,1,100,10,1,,,Madhya Pradesh,EM5,1000,71.42857143,1,0,0,Madhya Pradesh,Indore,Middle,0,2-10Cr
+4,Beauty/Fashion,470,,,100,2,5000,1,100,3,1,,,Karnataka,WomanLikeU,3333.333333,33.33333334,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,2-10Cr
+4,Others,320,,,90,5,1800,,,,,,,"Delhi,Jammu & Kashmir",BookLeafPublishing,,,2,1,0.5,"Delhi,Jammu & Kashmir","Delhi,Srinagar",Young,0-0.5,2-10Cr
+4,Fitness/Sports/Outdoors,120,,,150,1,15000,1,150,3.5,2,funded,yes,Karnataka,Str8bat,4285.714286,71.42857143,3,0,0,Karnataka,Bangalore,Old,0,50L-2Cr
+4,Beauty/Fashion,450,,,100,2.5,4000,1,100,8,1,funded,,Maharashtra,Ruby'sOrganics,1250,68.75,1,1,1,Maharashtra,Mumbai,Middle,0.5-1,2-10Cr
+4,Children/Education,70,,,50,5,1000,,,,,funded,,Tamil Nadu,TheGoodDoll,,,2,1,0.5,Tamil Nadu,Ooty,Middle,0-0.5,50L-2Cr
+4,Manufacturing,,,,70,1,7000,0,,,,,,Delhi,Schickwheel,,,2,0,0,Delhi,Delhi,Middle,0,
+4,Children/Education,254,,,80,4,2000,1,100,10,5,funded,,Maharashtra,ClapStoreToys,1000,50,2,0,0,Maharashtra,Pune,Young,0,2-10Cr
+4,Manufacturing,700,15,,50,1,5000,1,175,4.38,3,funded,,Madhya Pradesh,RahejaSolarFoodProcessing,3995.43379,20.0913242,2,1,0.5,Madhya Pradesh,Indore,Middle,0-0.5,2-10Cr
+4,Fitness/Sports/Outdoors,261,,,50,2.5,2000,1,50,4,2,funded,,Madhya Pradesh,Wanderlooms,1250,37.5,2,0,0,Madhya Pradesh,Bhopal,Middle,0,2-10Cr
+4,Lifestyle/Home,175,,,50,2.5,2000,1,50,4,1,,,Uttar Pradesh,Ugees,1250,37.5,2,1,0.5,Uttar Pradesh,Noida,Middle,0-0.5,50L-2Cr
+4,Business Services,3000,,,100,0.75,13333.33333,0,,,,,,Haryana,Alt.fCoworking,,,2,0,0,Haryana,Gurugram,Middle,0,>10Cr
+4,Beauty/Fashion,1180,,5,100,2.5,4000,1,200,20,3,,,"Punjab,West Bengal",BurgerBae,1000,75,3,2,0.666666667,"Punjab,West Bengal","Ludhiana,Kolkata",Young,0.5-1,>10Cr
+4,Food and Beverage,,,,50,0.3,16666.66667,1,90,1,2,funded,,Karnataka,BobaBhai,9000,46.00000001,1,0,0,Karnataka,Bangalore,Middle,0,
+4,Beauty/Fashion,320,,,100,4,2500,,,,,funded,,"Maharashtra,Delhi",Hexafun,,,2,1,0.5,"Maharashtra,Delhi","Mumbai,Delhi",Middle,0-0.5,2-10Cr
+4,Food and Beverage,,,,50,5,1000,1,50,10,1,,,Chhattisgarh,RepeatGud,500,50,1,1,1,Chhattisgarh,Raipur,Young,0.5-1,
+4,Fitness/Sports/Outdoors,85,,9,50,2,2500,0,,,,,,Punjab,SkateSupplyIndia,,,2,1,0.5,Punjab,Chandigarh,Middle,0-0.5,50L-2Cr
+4,Food and Beverage,2915,,,40,1.8,2222.222222,,,,,funded,,Maharashtra,UtopianDrinks,,,2,1,0.5,Maharashtra,Thane,Middle,0-0.5,>10Cr
+4,Green/CleanTech,,35,,50,2,2500,0,,,,,,Maharashtra,GOFIG,,,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,
+4,Food and Beverage,,,,40,1.5,2666.666667,1,40,2,1,funded,,Gujarat,Joyspoon,2000,25.00000001,2,1,0.5,Gujarat,Ahmedabad,Young,0-0.5,
+4,Children/Education,110,,,100,1,10000,1,100,1.5,3,,,Karnataka,bambinos,6666.666667,33.33333333,2,0,0,Karnataka,Bangalore,Middle,0,50L-2Cr
+4,Children/Education,150,,,60,4,1500,1,66,7,2,yes,,Gujarat,FundooLabs,942.8571429,37.14285714,1,0,0,Gujarat,Vadodara,Middle,0,50L-2Cr
+4,Food and Beverage,550,,7,80,4,2000,1,80,8,2,,,Bihar,Gaon,1000,50,1,0,0,Bihar,Champaran,Middle,0,2-10Cr
+4,Beauty/Fashion,18,,,20,12,166.6666667,1,20,12,2,,,Meghalaya,EriWeave,166.6666667,0,2,2,1,Meghalaya,Kdonghulu,Middle,0.5-1,0-50L
+4,Food and Beverage,150,,39,100,6.5,1538.461538,1,100,9,2,,,Maharashtra,PaleooBakes,1111.111111,27.77777776,2,2,1,Maharashtra,Mumbai,Middle,0.5-1,50L-2Cr
+4,Medical/Health,0,,,100,8,1250,,,,,,yes,Karnataka,NeuraSim,,,3,0,0,Karnataka,Bangalore,Middle,0,Pre-revenue
+4,Beauty/Fashion,,,,0.0001,1,0.01,1,10,4,5,,,Bihar,Offmint,250,-2499900,1,0,0,Bihar,Samastipur,Middle,0,
+4,Lifestyle/Home,55,,8,50,7,714.2857143,1,30,10,2,,,Delhi,Chokhat,300,58,1,1,1,Delhi,Delhi,Middle,0.5-1,50L-2Cr
+4,Food and Beverage,,,,60,3.5,1714.285714,,,,,,,Haryana,ZenmaCoffee,,,2,1,0.5,Haryana,Gurugram,Young,0-0.5,
+4,Children/Education,,58,,60,1,6000,,,,,,,Maharashtra,TheEleFant,,,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,
+4,Food and Beverage,1000,40,20,60,1,6000,1,60,1,1,funded,,Uttar Pradesh,BetterNutrition,6000,0,2,1,0.5,Uttar Pradesh,Lucknow,Middle,0-0.5,2-10Cr
+4,Beauty/Fashion,363,74,,100,2.5,4000,,,,,,,Haryana,PinqPolka,,,3,2,0.666666667,Haryana,Faridabad,Middle,0.5-1,2-10Cr
+4,Medical/Health,,,,100,2,5000,1,100,4.76,2,funded,yes,Haryana,Vibrasense,2100.840336,57.98319328,1,0,0,Haryana,Sonipat,Middle,0,
+4,Children/Education,,,,40,20,200,1,40,20,1,,,Rajasthan,NearBook,200,0,1,0,0,Rajasthan,Sanchore,Young,0,
+4,Medical/Health,,,,50,5,1000,,,,,,,Delhi,Memotag,,,1,0,0,Delhi,Delhi,Young,0,
+4,Beauty/Fashion,,,,54,3,1800,,,,,,,"Karnataka,Assam,Jharkhand",Klimate,,,3,0,0,"Karnataka,Assam,Jharkhand","Bangalore,Gular",Young,0,
+4,Medical/Health,834,,,100,3,3333.333333,1,200,7,4,funded,,Assam,HealthFab,2857.142857,14.28571428,3,0,0,Assam,,Middle,0,2-10Cr
+4,Others,165,,,100,3,3333.333333,0,,,,,,Delhi,PieMatrix,,,2,0,0,Delhi,Delhi,Young,0,50L-2Cr
+4,Beauty/Fashion,,,,100,1,10000,1,100,4,3,yes,,Gujarat,Sudathi,2500,75,3,0,0,Gujarat,Surat,Middle,0,
+4,Medical/Health,,,,50,1.25,4000,1,100,5,2,,,Telangana,Moderate,2000,50,3,1,0.333333333,Telangana,Hyderabad,Middle,0-0.5,
+4,Medical/Health,,,,36,3,1200,1,36,5,5,,,"Uttar Pradesh,Rajasthan",HireForCare,720,40,2,0,0,"Uttar Pradesh,Rajasthan","Ghaziabad,Jaipur",Middle,0,
+4,Medical/Health,,67,,80,6,1333.333333,,,,,,,Maharashtra,DreamSmile,,,2,0,0,Maharashtra,Mumbai,Middle,0,
+4,Food and Beverage,,,,50,1,5000,1,50,5,1,,,Maharashtra,Madmix,1000,80,1,0,0,Maharashtra,Mumbai,Middle,0,
+4,Beauty/Fashion,1350,76,,126,1,12600,1,126,1,2,,,Maharashtra,Palmonas,12600,0,2,1,0.5,Maharashtra,Pune,Middle,0-0.5,>10Cr
+4,Vehicles/Electrical Vehicles,,,,350,5,7000,,,,,,,Maharashtra,MKPowerAndMobility,,,2,0,0,Maharashtra,Pune,Old,0,
+4,Beauty/Fashion,400,,,70,2,3500,1,70,5,1,,,Haryana,Nidhi'sGrandmaaSecret,1400,60,3,2,0.666666667,Haryana,Gurugram,Middle,0.5-1,2-10Cr
+4,Manufacturing,2193,13,,100,1.5,6666.666667,1,100,2.5,1,,,Gujarat,Solnce,4000,40,2,0,0,Gujarat,Surat,Middle,0,>10Cr
+4,Lifestyle/Home,526,,,70,1,7000,,,,,,,Karnataka,BornGood,,,1,0,0,Karnataka,Bangalore,Middle,0,2-10Cr
+4,Beauty/Fashion,345,,,75,3,2500,1,100,4,2,yes,,Haryana,DorabiAndAmili,2500,0,3,2,0.666666667,Haryana,Gurugram,Middle,0.5-1,2-10Cr
+4,Children/Education,1070,,,100,0.8,12500,1,100,1.6,1,funded,,Gujarat,ZebraLearn,6250,50,2,1,0.5,Gujarat,Surat,Middle,0-0.5,>10Cr
+4,Lifestyle/Home,1400,,,50,1,5000,,,,,,,Haryana,ExclusiveLane,,,2,0,0,Haryana,Gurugram,Middle,0,>10Cr
+4,Technology/Software,,,,50,1,5000,1,50,2.5,1,funded,,Karnataka,Medial,2000,60,4,0,0,Karnataka,Bangalore,Young,0,
+4,Food and Beverage,178,,,20,10,200,,,,,,,Gujarat,PanchalDairy,,,2,0,0,Gujarat,Surendranagar,Middle,0,50L-2Cr
+4,Children/Education,,,,50,1,5000,,,,,funded,,Kerala,MusicPandit,,,1,1,1,Kerala,Kochi,Middle,0.5-1,
+4,Children/Education,192,,,100,2,5000,1,50,6,3,,,Uttar Pradesh,Cograd,833.3333333,83.33333333,2,0,0,Uttar Pradesh,Etawah,Middle,0,50L-2Cr
+4,Food and Beverage,1447,,,50,0.5,10000,1,50,0.5,1,funded,,Rajasthan,EatBetterCo,10000,0,3,2,0.666666667,Rajasthan,Jaipur,Middle,0.5-1,>10Cr
+4,Medical/Health,705,,,75,1,7500,1,75,2.5,1,funded,,Telangana,Earthful,3000,60,2,2,1,Telangana,Hyderabad,Middle,0.5-1,2-10Cr
+4,Vehicles/Electrical Vehicles,620,,,100,2,5000,1,50,3,1,yes,,Delhi,Trajectory,1666.666667,66.66666666,2,0,0,Delhi,Delhi,Middle,0,2-10Cr
+4,Green/CleanTech,356,,20,60,1.5,4000,,,,,,,,KaviThePoetry-ArtProject,,,2,1,0.5,,,Middle,0-0.5,2-10Cr
+4,Agriculture,924,,,50,1,5000,1,5,2,1,,,Haryana,F2DF,250,95,4,1,0.25,Haryana,Jind,Middle,0-0.5,2-10Cr
+4,Medical/Health,,,,100,2.5,4000,,,,,,yes,"Kerala,Andhra Pradesh",SugarStrings.ai,,,3,0,0,"Kerala,Andhra Pradesh","Kalady, Vuyyuru",Middle,0,
+4,Children/Education,1250,,,75,1,7500,1,75,2,1,funded,,Rajasthan,MomsHome,3750,50,2,0,0,Rajasthan,Jaipur,Middle,0,>10Cr
+4,Food and Beverage,,65,,100,4.16,2403.846154,,,,,funded,,Delhi,Catwalk,,,2,0,0,Delhi,Delhi,Middle,0,
+4,Beauty/Fashion,670,,,100,1.5,6666.666667,1,300,6,1,funded,,Delhi,Beautywise,5000,25,2,1,0.5,Delhi,Delhi,Middle,0-0.5,2-10Cr
+4,Medical/Health,,,,50,1.25,4000,1,50,5,1,,,Karnataka,Ivory,1000,75,2,0,0,Karnataka,Bangalore,Middle,0,
+4,Business Services,368,,,100,5,2000,1,50,5,1,,,Haryana,TheHousePartyBySavar,1000,50,2,1,0.5,Haryana,Gurugram,Middle,0-0.5,2-10Cr
+4,Food and Beverage,,58,31,60,4,1500,,,,,yes,,"Karnataka,Uttar Pradesh",GlowGlossary,,,2,2,1,"Karnataka,Uttar Pradesh","Bangalore,Ghaziabad",Middle,0.5-1,
+4,Medical/Health,90,,,100,5,2000,,,,,,,Punjab,SinghDentalCare,,,1,0,0,Punjab,Amritsar,Middle,0,50L-2Cr
+4,Food and Beverage,174,47,,50,2,2500,1,50,2.8,1,funded,,Rajasthan,TribalVeda,1785.714286,28.57142856,2,1,0.5,Rajasthan,Udaipur,Middle,0-0.5,50L-2Cr
+4,Beauty/Fashion,22,,,50,5,1000,,,,,,yes,Gujarat,Anuvad,,,1,1,1,Gujarat,Ahmedabad,Middle,0.5-1,0-50L
+4,Fitness/Sports/Outdoors,9100,70,,150,0.5,30000,1,150,1,2,funded,,Punjab,Fitelo,15000,50,2,0,0,Punjab,Mohali,Middle,0,>10Cr
+4,Food and Beverage,,,,100,5,2000,,,,,yes,,West Bengal,Nanighar,,,2,1,0.5,West Bengal,Kolkata,Middle,0-0.5,
+4,Fitness/Sports/Outdoors,200,75,,100,1.67,5988.023952,1,50,1,1,funded,,Karnataka,GoodMonk,5000,16.5,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,50L-2Cr
+4,Business Services,378,,,100,3,3333.333333,,,,,yes,,Delhi,Artbuzz,,,2,1,0.5,Delhi,Delhi,Middle,0-0.5,2-10Cr
+4,Food and Beverage,290,,,50,2,2500,,,,,funded,,Maharashtra,Tulua,,,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,2-10Cr
+4,Children/Education,1200,75,,75,1,7500,1,75,1.5,2,,,Maharashtra,Taffykids,5000,33.33333333,3,2,0.666666667,Maharashtra,Mumbai,Middle,0.5-1,>10Cr
+4,Lifestyle/Home,,,,30,3,1000,1,30,3,2,,yes,Karnataka,WhaleWearables,1000,0,2,1,0.5,Karnataka,Belagavi,Young,0-0.5,
+4,Medical/Health,860,68,,100,1.25,8000,,,,,,,Punjab,Zingavita,,,2,0,0,Punjab,Chandigarh,Middle,0,2-10Cr
+4,Beauty/Fashion,120,,,75,5,1500,,,,,,,Maharashtra,DhaagaLife,,,3,3,1,Maharashtra,Mumbai,Middle,0.5-1,50L-2Cr
+4,Lifestyle/Home,58,,,60,12,500,,,,,,,Gujarat,Tileskraft,,,1,1,1,Gujarat,Borbi,Young,0.5-1,50L-2Cr
+4,Lifestyle/Home,80,,,37.5,2.5,1500,,,,,,,Maharashtra,Krishnsakhi,,,2,1,0.5,Maharashtra,Mumbai,Old,0-0.5,50L-2Cr
+4,Agriculture,322,,,75,1.5,5000,0,,,,funded,yes,Maharashtra,BoreCharger,,,2,0,0,Maharashtra,Pune,Middle,0,2-10Cr
+4,Lifestyle/Home,,,,75,0.5,15000,,,,,funded,,Karnataka,SuperBolter,,,1,0,0,Karnataka,Bangalore,Middle,0,
+4,Children/Education,,,,60,5,1200,,,,,,,"Delhi,Madhya Pradesh",HiveSchool,,,3,0,0,"Delhi,Madhya Pradesh","Delhi,Indore",Young,0,
+4,Lifestyle/Home,206,,,70,5,1400,,,,,,,Gujarat,Tintbox,,,2,1,0.5,Gujarat,Ahmedabad,Middle,0-0.5,2-10Cr
+4,Lifestyle/Home,,,,35,5,700,1,35,5,2,,,Delhi,EasyRugs,700,0,2,1,0.5,Delhi,Delhi,Middle,0-0.5,
+4,Beauty/Fashion,93,43,,50,1,5000,,,,,,,Delhi,StylesTry,,,2,0,0,Delhi,Delhi,Young,0,50L-2Cr
+4,Lifestyle/Home,110,,,50,2,2500,,,,,,,Karnataka,Quitci,,,2,0,0,Karnataka,Kolar,Middle,0,50L-2Cr
+4,Food and Beverage,140,53,,100,6.5,1538.461538,1,100,18,2,funded,,Delhi,FitFeast,555.5555556,63.88888888,1,0,0,Delhi,Delhi,Young,0,50L-2Cr
+4,Beauty/Fashion,9650,,,300,1,30000,1,100,1,1,,,Karnataka,TheBearHouse,10000,66.66666667,2,1,0.5,Karnataka,Bangalore,Middle,0-0.5,>10Cr
+4,Animal/Pets,,,,45,5,900,,,,,,,Karnataka,UrbanAnimal,,,2,0,0,Karnataka,Bangalore,Young,0,
+4,Lifestyle/Home,,,,60,1,6000,,,,,funded,,Delhi,Nooky,,,2,1,0.5,Delhi,Delhi,Middle,0-0.5,
+4,Beauty/Fashion,20,,,50,7,714.2857143,,,,,,,Bihar,Subculture,,,1,0,0,Bihar,Ara,Young,0,0-50L
+4,Liquor/Alcohol,,46,,150,0.5,30000,,,,,funded,yes,Delhi,Woodsmen,,,1,0,0,Delhi,Delhi,Middle,0,
+4,Green/CleanTech,,,,50,1.5,3333.333333,1,200,10,4,,yes,West Bengal,BhavisyaPlast,2000,39.99999999,1,1,1,West Bengal,Kolkata,Young,0.5-1,
+4,Green/CleanTech,1700,40,15,100,1.25,8000,1,50,1,2,funded,,Rajasthan,Ecoil,5000,37.5,2,1,0.5,Rajasthan,Jaipur,Middle,0-0.5,>10Cr
+4,Green/CleanTech,270,,,100,3.33,3003.003003,,,,,yes,,Karnataka,Rescript,,,2,0,0,Karnataka,Bangalore,Middle,0,2-10Cr
+4,Others,20,,,21.3,7,304.2857143,1,21.3,7,2,,,Maharashtra,TickleYourArt,304.2857143,0,3,3,1,Maharashtra,Pune,Young,0.5-1,0-50L
+4,Medical/Health,0,,,80,2,4000,1,40,1,1,funded,,Tamil Nadu,Symbionic,4000,0,2,0,0,Tamil Nadu,Chennai,Middle,0,Pre-revenue
+4,Entertainment,65,,,150,1.5,10000,,,,,,,Delhi,XLCinema,,,2,1,0.5,Delhi,Delhi,Middle,0-0.5,50L-2Cr
+5,Food and Beverage,,70,,100,1,10000,1,250,5,2,,,Maharashtra,TheCroffleGuys,5000,50,4,0,0,Maharashtra,Mumbai,Middle,0,
+5,Beauty/Fashion,1000,70,,100,1,10000,,,,,,,Rajasthan,LewisiaWellness,,,1,0,0,Rajasthan,Jaipur,Middle,0,2-10Cr
+5,Children/Education,,,,50,5,1000,,,,,,,Uttar Pradesh,GuuglyWuugly,,,1,0,0,Uttar Pradesh,Lucknow,Young,0,
+5,Children/Education,0,,,100,2,5000,1,200,4,2,funded,,Maharashtra,EMoMee,5000,0,2,1,0.5,Maharashtra,Mumbai,Middle,0-0.5,Pre-revenue
+5,Entertainment,,30,,75,1.5,5000,1,75,5,2,funded,,Delhi,CaptureATrip,1500,70,2,0,0,Delhi,Delhi,Middle,0,
+5,Children/Education,,,,75,1,7500,0,,,,,,Haryana,Loopie,,,1,1,1,Haryana,Gurugram,Middle,0.5-1,
+5,Technology/Software,,,,100,1,10000,1,400,9,4,funded,,Haryana,SaveSage,4444.444444,55.55555556,1,0,0,Haryana,Gurugram,Middle,0,
+5,Technology/Software,,,,200,0.67,29850.74627,1,200,1.25,1,funded,yes,"Uttar Pradesh,Rajasthan",KalamLabs,16000,46.4,3,0,0,"Uttar Pradesh,Rajasthan","Lucknow,Kanpur,Kota",Middle,0,
+5,Beauty/Fashion,,,,50,5,1000,,,,,,,Delhi,Panteazy,,,2,0,0,Delhi,Delhi,Middle,0,
+5,Food and Beverage,,,,36,1,3600,1,200,8,2,funded,,Rajasthan,GoatLife,2500,30.55555556,1,0,0,Rajasthan,Kota,Young,0,
+5,Green/CleanTech,0,,,105,6.5,1615.384615,,,,,funded,,Gujarat,Planyt,,,1,0,0,Gujarat,Vadodara,Middle,0,Pre-revenue
+5,Children/Education,2600,,,80,1,8000,,,,,funded,yes,Delhi,Avishkaar,,,3,1,0.333333333,Delhi,Delhi,Middle,0-0.5,>10Cr
+5,Beauty/Fashion,620,35,,75,1,7500,1,300,6,4,yes,,Haryana,Emori,5000,33.33333333,1,1,1,Haryana,Gurugram,Middle,0.5-1,2-10Cr
+5,Beauty/Fashion,,35,,108,1,10800,,,,,funded,,Maharashtra,TrueDiamond,,,2,0,0,Maharashtra,Mumbai,Middle,0,
+5,Animal/Pets,,,,68,1,6800,1,75,1,3,funded,,Uttar Pradesh,Smylo,7500,-10.29411765,2,0,0,Uttar Pradesh,Kanpur,Middle,0,
+5,Animal/Pets,1850,47,,100,1.2,8333.333333,1,100,4,2,yes,,Delhi,Nootie,2500,70,3,0,0,Delhi,Delhi,Middle,0,>10Cr
+5,Food and Beverage,,50,,30,5,600,,,,,,,Maharashtra,Pistabarfi,,,2,0,0,Maharashtra,Mumbai,Middle,0,
+5,Food and Beverage,,,,120,2,6000,1,120,8,2,yes,,Maharashtra,CorelLifecare,1500,75,3,0,0,Maharashtra,Thane,Middle,0,
+5,Technology/Software,,,,40,2,2000,1,40,10,1,,,Maharashtra,vryse,400,80,1,0,0,Maharashtra,Pune,Young,0,
+5,Food and Beverage,,85,,70,10,700,1,70,15,3,,,Gujarat,MyPB,466.6666667,33.33333333,1,0,0,Gujarat,Amreli,Middle,0,
+5,Medical/Health,,,,100,1,10000,1,100,10,3,yes,yes,Karnataka,xSTEP,1000,90,1,0,0,Karnataka,Bangalore,Middle,0,
+5,Beauty/Fashion,,,,100,2.5,4000,1,250,25,1,yes,,Haryana,TruthAndHair,1000,75,2,1,0.5,Haryana,Gurugram,Middle,0-0.5,
+5,Technology/Software,,,,100,10,1000,,,,,,,Delhi,Meta Fashion,,,2,0,0,Delhi,Delhi,Young,0,
+5,Lifestyle/Home,,80,,150,1,15000,1,150,1,2,,,Punjab,Japam,15000,0,1,0,0,Punjab,Mohali,Middle,0,
+5,Beauty/Fashion,,,,100,5,2000,,,,,,,Delhi,ZenBarefoot,,,2,0,0,Delhi,Delhi,Middle,0,
+5,Vehicles/Electrical Vehicles,,,,600,3,20000,1,100,3,1,funded,,Telangana,RIDEV,3333.333333,83.33333334,2,0,0,Telangana,Hyderabad,Young,0,
+5,Food and Beverage,,,,100,2,5000,1,100,2.5,2,funded,,Gujarat,Stroom,4000,20,3,0,0,Gujarat,Ahmedabad,Middle,0,
+5,Beauty/Fashion,,,16,100,5,2000,,,,,,,Madhya Pradesh,TBFO,,,2,1,0.5,Madhya Pradesh,Bhopal,Middle,0-0.5,
+5,Medical/Health,,,,60,5,1200,1,60,5,1,,,,Neurapexai,1200,0,1,0,0,,,Young,0,
+5,Fitness/Sports/Outdoors,,,,75,10,750,,,,,,,,Wrestlefanent,,,,,,,,,,
+5,Medical/Health,,,,100,0.5,20000,,,,,,,,Ayuvya and imfresh,,,,,,,,,,
+5,Food and Beverage,,,,500,2,25000,1,200,12,2,,,,Every morning cartel,1666.666667,93.33333333,,,,,,,,
+5,Technology/Software,,,,100,5,2000,1,50,5,1,,,,Cinefai studios,1000,50,,,,,,,,
+5,Vehicles/Electrical Vehicles,,,,100,2,5000,,,,,,,,Sampark,,,,,,,,,,
+5,Technology/Software,,,,100,1,10000,1,150,3,1,,,,Sovrenn,5000,50,,,,,,,,
+5,Technology/Software,,,,50,2,2500,1,50,1,1,,,,Multibagg.ai,5000,-100,,,,,,,,
+5,,,,,200,2.5,8000,1,100,2,1,,,,Uprear Build,5000,37.5,,,,,,,,
+5,Food and Beverage,,,,100,5,2000,,,,,,,,PaperPro,,,,,,,,,,
+5,Medical/Health,,,,100,4,2500,1,100,9,3,,,,Cosmo health,1111.111111,55.55555556,,,,,,,,
+5,Beauty/Fashion,,,,100,0.5,20000,1,100,0.57,1,,,,Galli labs,17543.85965,12.28070175,,,,,,,,
+5,Technology/Software,,,,60,1,6000,1,80,2,1,,,,Twin,4000,33.33333333,,,,,,,,
+5,,,,,50,5,1000,1,10,5,1,,,,RCX light,200,80,,,,,,,,
+5,Food and Beverage,,,,100,1,10000,1,100,1.33,2,,,,Awsum,7518.796992,24.81203008,,,,,,,,
+5,Beauty/Fashion,,,,180,1,18000,1,180,1,2,,,,Phitku,18000,0,,,,,,,,
+5,Technology/Software,,,,100,4,2500,,,,,,,,9DXR labs,,,,,,,,,,
+5,Medical/Health,,,,100,3.33,3003.003003,,,,,,,,Pureflow,,,,,,,,,,
+5,Medical/Health,,,,60,5,1200,1,200,20,1,,,,Get snappy,1000,16.66666667,,,,,,,,
+5,Lifestyle/Home,,,,200,5,4000,1,100,10,1,,,,Awayddings,1000,75,,,,,,,,
+5,Lifestyle/Home,,,,90,2,4500,1,200,10,2,,,,Urbanwipe,2000,55.55555556,,,,,,,,
+5,Beauty/Fashion,,,,103,1,10300,1,103,1,1,,,,Antinorm,10300,0,,,,,,,,
+5,Food and Beverage,,,,300,2,15000,,,,,,,,Sepoy & co,,,,,,,,,,
+5,Beauty/Fashion,,,,150,0.5,30000,1,200,10,1,,,,Bonkers corner,2000,93.33333333,,,,,,,,
+5,Medical/Health,,,,50,1.67,2994.011976,,,,,,,,Bubble me,,,,,,,,,,
+5,Medical/Health,,,,100,4,2500,,,,,,,,Out live,,,,,,,,,,
+5,,,,,90,1,9000,,,,,,,,Metadrive,,,,,,,,,,
+5,Animal/Pets,,,,20,1,2000,1,20,1,2,,,,Sparsh brush,2000,0,,,,,,,,
+5,Beauty/Fashion,,,,100,1.5,6666.666667,1,200,8,2,,,,Shesha Ayurveda,2500,62.5,,,,,,,,
+5,Food and Beverage,,,,75,5,1500,1,80,12,3,,,,Cookie cartel,666.6666667,55.55555555,,,,,,,,
+5,,,,,100,1,10000,,,,,,,,Avia litewings,,,,,,,,,,
+5,,,,,150,1,15000,,,,,,,,Aabo ring,,,,,,,,,,
+5,Beauty/Fashion,,,,120,2,6000,1,120,3,1,,,,Krvvy,4000,33.33333333,,,,,,,,
+5,Beauty/Fashion,,,,50,1.25,4000,1,200,15,1,,,,Invogue,1333.333333,66.66666668,,,,,,,,
+5,,,,,75,5,1500,1,75,5,1,,,,Taasha craft,1500,0,,,,,,,,
+5,,,,,50,2,2500,,,,,,,,Mishmash naturals,,,,,,,,,,
+5,,,,,75,5,1500,,,,,,,,Indian school of calisthenics,,,,,,,,,,
+5,,,,,50,2.1,2380.952381,1,150,7.5,3,,,,Wholeleaf,2000,16,,,,,,,,
+5,,,,,200,1.5,13333.33333,,,,,,,,Chewie by Mankomb,,,,,,,,,,
+5,Food and Beverage,,,,75,5,1500,,,,,,,,Madrasi kaapi house,,,,,,,,,,
